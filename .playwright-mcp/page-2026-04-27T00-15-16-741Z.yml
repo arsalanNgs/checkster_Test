@@ -1,0 +1,177 @@
+- main [ref=e4]:
+  - generic [ref=e5]:
+    - navigation [ref=e7]:
+      - link "All6" [ref=e8] [cursor=pointer]:
+        - /url: "#?"
+      - link "Passed0" [ref=e9] [cursor=pointer]:
+        - /url: "#?q=s%3Apassed"
+      - link "Failed6" [ref=e10] [cursor=pointer]:
+        - /url: "#?q=s%3Afailed"
+        - img [ref=e11]
+        - text: Failed6
+      - link "Flaky0" [ref=e13] [cursor=pointer]:
+        - /url: "#?q=s%3Aflaky"
+      - link "Skipped0" [ref=e14] [cursor=pointer]:
+        - /url: "#?q=s%3Askipped"
+      - link "Speedboard" [ref=e15] [cursor=pointer]:
+        - /url: "#?speedboard"
+        - img [ref=e16]
+      - button "Settings" [ref=e18] [cursor=pointer]:
+        - img [ref=e19]
+    - generic [ref=e21]:
+      - img
+      - textbox "Search tests" [ref=e22]
+  - generic [ref=e171]:
+    - generic [ref=e172]:
+      - generic [ref=e173]:
+        - generic [ref=e174]: Templates — daily-life end-to-end scenarios
+        - link "next »" [ref=e178] [cursor=pointer]:
+          - /url: "#?testId=29f42c15ac84f7a0d256-b6534e1512847c2041f7"
+      - generic [ref=e179]: "TC-TPL-DAILY-001: Vehicle pre-trip inspection (Heading + Question/Text + Yes/No with Yes & No follow-ups + Signature)"
+    - generic [ref=e180]:
+      - generic [ref=e182]: manage/templates/Templates/daily-life-scenarios.spec.ts:100
+      - link "View Trace" [ref=e184] [cursor=pointer]:
+        - /url: http://localhost:9323/trace/index.html?trace=file:///C:/Users/arsal/.gemini/antigravity/scratch/checkster-automation/test-results/manage-templates-Templates-8a2a8-es-No-follow-ups-Signature--chromium-retry1/trace.zip
+        - img [ref=e185]
+        - generic [ref=e187]: View Trace
+      - generic [ref=e188]: "|"
+      - generic [ref=e189]: 1.0m
+    - generic [ref=e192] [cursor=pointer]: chromium
+    - generic [ref=e194]:
+      - tablist [ref=e196]:
+        - tab "Run 30.2s" [selected] [ref=e197] [cursor=pointer]:
+          - generic [ref=e199]:
+            - img [ref=e200]
+            - text: Run
+            - generic [ref=e202]: 30.2s
+        - 'tab "Retry #1 30.2s" [ref=e203] [cursor=pointer]':
+          - generic [ref=e205]:
+            - img [ref=e206]
+            - text: "Retry #1"
+            - generic [ref=e208]: 30.2s
+      - tabpanel "Run 30.2s" [ref=e209]:
+        - generic [ref=e210]:
+          - generic [ref=e211]:
+            - button "Errors" [expanded] [ref=e212] [cursor=pointer]:
+              - img [ref=e213]
+              - text: Errors
+            - region [ref=e215]:
+              - generic [ref=e217]: Test timeout of 30000ms exceeded.
+              - generic [ref=e219]: "Error: expect(locator).toBeHidden() failed Locator: locator('aside.mud-drawer-pos-right.mud-drawer-temporary.mud-drawer--open') Expected: hidden Received: visible Call log: - Expect \"toBeHidden\" with timeout 10000ms - waiting for locator('aside.mud-drawer-pos-right.mud-drawer-temporary.mud-drawer--open') 4 × locator resolved to <aside class=\"mud-drawer mud-drawer-pos-right mud-drawer--open mud-drawer-md mud-drawer-clipped-never mud-elevation-1 mud-drawer-temporary\">…</aside> - unexpected value \"visible\" at ..\\src\\pages\\TemplatesPage.ts:275 273 | await this.configDrawerSaveButton.waitFor({ state: 'visible', timeout: 5000 }); 274 | await this.configDrawerSaveButton.evaluate((el) => (el as HTMLButtonElement).click()); > 275 | await expect(this.configDrawer).toBeHidden({ timeout: 10000 }); | ^ 276 | } 277 | 278 | /** at TemplatesPage.saveConfigDrawer (C:\\Users\\arsal\\.gemini\\antigravity\\scratch\\checkster-automation\\src\\pages\\TemplatesPage.ts:275:37) at TemplatesPage.addAndSaveQuestionWidget (C:\\Users\\arsal\\.gemini\\antigravity\\scratch\\checkster-automation\\src\\pages\\TemplatesPage.ts:304:5) at C:\\Users\\arsal\\.gemini\\antigravity\\scratch\\checkster-automation\\tests\\manage\\templates\\Templates\\daily-life-scenarios.spec.ts:133:7"
+          - generic [ref=e220]:
+            - button "Test Steps" [expanded] [ref=e221] [cursor=pointer]:
+              - img [ref=e222]
+              - text: Test Steps
+            - region [ref=e224]:
+              - generic [ref=e225]:
+                - img
+                - searchbox "Filter steps" [ref=e226]
+              - treeitem "Before Hooks" [ref=e227]:
+                - generic [ref=e228] [cursor=pointer]:
+                  - img [ref=e229]
+                  - generic "Before Hooks" [ref=e231]:
+                    - img [ref=e232]
+                    - generic [ref=e234]: Before Hooks
+                    - generic [ref=e235]: 15.8s
+              - treeitem "Attach \"Allure Metadata (metadata)\"" [ref=e236]:
+                - generic "Attach \"Allure Metadata (metadata)\"" [ref=e238] [cursor=pointer]:
+                  - img [ref=e239]
+                  - generic [ref=e241]:
+                    - text: Attach "Allure Metadata (metadata)" ✕ 3
+                    - generic [ref=e242]: — ../node_modules/allure-playwright/src/runtime.ts:58
+                  - link "reveal attachment" [ref=e243]:
+                    - /url: http://localhost:9323/#?testId=29f42c15ac84f7a0d256-1af6cd6d37514dda5b29&run=0&anchor=attachment-2
+                    - img [ref=e244]
+                  - generic [ref=e246]: 3ms
+              - treeitem "Create template \"MCP-Daily-Vehicle-1777247664099\"" [ref=e247]:
+                - generic [ref=e248] [cursor=pointer]:
+                  - img [ref=e249]
+                  - generic "Create template \"MCP-Daily-Vehicle-1777247664099\"" [ref=e251]:
+                    - img [ref=e252]
+                    - generic [ref=e254]: Create template "MCP-Daily-Vehicle-1777247664099"
+                    - generic [ref=e255]: 5.6s
+              - treeitem "Query count locator('.diagram-node')" [ref=e256]:
+                - generic [ref=e257] [cursor=pointer]:
+                  - img [ref=e258]
+                  - generic "Query count locator('.diagram-node')" [ref=e260]:
+                    - img [ref=e261]
+                    - generic [ref=e263]:
+                      - text: Query count locator('.diagram-node')
+                      - generic [ref=e264]: — ../src/pages/TemplatesPage.ts:198
+                    - generic [ref=e265]: 4ms
+              - treeitem "Surface-check Heading drawer" [ref=e266]:
+                - generic [ref=e267] [cursor=pointer]:
+                  - img [ref=e268]
+                  - generic "Surface-check Heading drawer" [ref=e270]:
+                    - img [ref=e271]
+                    - generic [ref=e273]: Surface-check Heading drawer
+                    - generic [ref=e274]: 1.7s
+              - treeitem "Commit licence-plate Question (Text)" [ref=e275]:
+                - generic [ref=e276] [cursor=pointer]:
+                  - img [ref=e277]
+                  - generic "Commit licence-plate Question (Text)" [ref=e279]:
+                    - img [ref=e280]
+                    - generic [ref=e282]: Commit licence-plate Question (Text)
+                    - generic [ref=e283]: 7.2s
+              - treeitem "After Hooks" [ref=e284]:
+                - generic [ref=e285] [cursor=pointer]:
+                  - img [ref=e286]
+                  - generic "After Hooks" [ref=e288]:
+                    - img [ref=e289]
+                    - generic [ref=e291]: After Hooks
+                    - link "reveal attachment" [ref=e292]:
+                      - /url: http://localhost:9323/#?testId=29f42c15ac84f7a0d256-1af6cd6d37514dda5b29&run=0&anchor=attachment-5
+                      - img [ref=e293]
+                    - generic [ref=e295]: 202ms
+              - treeitem "Worker Cleanup" [ref=e296]:
+                - generic [ref=e297] [cursor=pointer]:
+                  - img [ref=e298]
+                  - generic "Worker Cleanup" [ref=e300]:
+                    - img [ref=e301]
+                    - generic [ref=e303]: Worker Cleanup
+                    - generic [ref=e304]: 280ms
+          - generic [ref=e305]:
+            - button "Screenshots" [expanded] [ref=e306] [cursor=pointer]:
+              - img [ref=e307]
+              - text: Screenshots
+            - region [ref=e309]:
+              - generic [ref=e310]:
+                - link [ref=e311] [cursor=pointer]:
+                  - /url: C:\Users\arsal\.gemini\antigravity\scratch\checkster-automation\test-results\manage-templates-Templates-8a2a8-es-No-follow-ups-Signature--chromium\test-failed-1.png
+                  - img [ref=e312]
+                - generic [ref=e314]:
+                  - img [ref=e315]
+                  - link "screenshot" [ref=e317] [cursor=pointer]:
+                    - /url: C:\Users\arsal\.gemini\antigravity\scratch\checkster-automation\test-results\manage-templates-Templates-8a2a8-es-No-follow-ups-Signature--chromium\test-failed-1.png
+          - generic [ref=e318]:
+            - button "Attachments" [expanded] [ref=e319] [cursor=pointer]:
+              - img [ref=e320]
+              - text: Attachments
+            - region [ref=e322]:
+              - generic [ref=e325]:
+                - img [ref=e326]
+                - link "Allure Metadata (metadata)" [ref=e328] [cursor=pointer]:
+                  - /url: http://localhost:9323/data/f2852ea9cfaa7d85a65449010ee6d7e793ce19d7.dat
+              - generic [ref=e331]:
+                - img [ref=e332]
+                - link "Allure Metadata (metadata)" [ref=e334] [cursor=pointer]:
+                  - /url: http://localhost:9323/data/9db7afff6742e918a3644781a6bc2b2a591b7271.dat
+              - generic [ref=e337]:
+                - img [ref=e338]
+                - link "Allure Metadata (metadata)" [ref=e340] [cursor=pointer]:
+                  - /url: http://localhost:9323/data/04323832372e0d562030cc126b584033cd6fede6.dat
+              - generic [ref=e343]:
+                - img [ref=e344]
+                - link "Allure Metadata (metadata)" [ref=e346] [cursor=pointer]:
+                  - /url: http://localhost:9323/data/e3e16c57a283ca60455aadabe07a46bca4d26e16.dat
+              - generic [ref=e349]:
+                - img [ref=e350]
+                - link "Allure Metadata (metadata)" [ref=e352] [cursor=pointer]:
+                  - /url: http://localhost:9323/data/79e9bd226da82400dc2d269458da2e71bfb4148b.dat
+              - generic [ref=e355]:
+                - img [ref=e356]
+                - link "error-context" [ref=e358] [cursor=pointer]:
+                  - /url: C:\Users\arsal\.gemini\antigravity\scratch\checkster-automation\test-results\manage-templates-Templates-8a2a8-es-No-follow-ups-Signature--chromium\error-context.md
+          - 'button "Executed in Worker #0" [ref=e360] [cursor=pointer]':
+            - img [ref=e361]
+            - text: "Executed in Worker #0"

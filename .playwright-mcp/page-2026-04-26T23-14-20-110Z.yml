@@ -1,0 +1,444 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - toolbar [ref=e6]:
+      - button [ref=e7] [cursor=pointer]:
+        - img [ref=e9]
+      - link "Logo" [ref=e12] [cursor=pointer]:
+        - /url: /
+        - img "Logo" [ref=e13]
+      - button [ref=e15] [cursor=pointer]:
+        - img [ref=e17]:
+          - img [ref=e18]
+    - complementary [ref=e19]:
+      - navigation [ref=e21]:
+        - navigation [ref=e23]:
+          - navigation [ref=e24]:
+            - link "Home" [ref=e26] [cursor=pointer]:
+              - /url: /dashboard/home
+              - img [ref=e27]
+              - generic [ref=e30]: Home
+            - link "Checklists" [ref=e32] [cursor=pointer]:
+              - /url: /checklists
+              - img [ref=e33]
+              - generic [ref=e36]: Checklists
+            - navigation "Manage" [ref=e37]:
+              - button "Toggle Manage" [expanded] [ref=e38] [cursor=pointer]:
+                - img [ref=e39]
+                - generic [ref=e42]: Manage
+                - img [ref=e43]
+              - navigation [ref=e49]:
+                - link "Templates" [ref=e51] [cursor=pointer]:
+                  - /url: /templates
+                  - img [ref=e52]
+                  - generic [ref=e55]: Templates
+                - link "Schedules" [ref=e57] [cursor=pointer]:
+                  - /url: /schedules
+                  - img [ref=e58]
+                  - generic [ref=e63]: Schedules
+                - link "Groups" [ref=e65] [cursor=pointer]:
+                  - /url: /TemplateGroups
+                  - img [ref=e66]
+                  - generic [ref=e69]: Groups
+                - link "Reports" [ref=e71] [cursor=pointer]:
+                  - /url: /Report
+                  - img [ref=e72]
+                  - generic [ref=e75]: Reports
+            - navigation "Settings" [ref=e76]:
+              - button "Toggle Settings" [expanded] [ref=e77] [cursor=pointer]:
+                - img [ref=e78]
+                - generic [ref=e82]: Settings
+                - img [ref=e83]
+              - navigation [ref=e89]:
+                - link "Organisation" [ref=e91] [cursor=pointer]:
+                  - /url: /settings/org
+                  - img [ref=e92]
+                  - generic [ref=e95]: Organisation
+                - link "User Admin" [ref=e97] [cursor=pointer]:
+                  - /url: /users
+                  - img [ref=e98]
+                  - generic [ref=e106]: User Admin
+                - link "Locations" [ref=e108] [cursor=pointer]:
+                  - /url: /locations
+                  - img [ref=e109]
+                  - generic [ref=e112]: Locations
+                - link "Dashboards" [ref=e114] [cursor=pointer]:
+                  - /url: /dashboards
+                  - img [ref=e115]
+                  - generic [ref=e118]: Dashboards
+                - link "Email Templates" [ref=e120] [cursor=pointer]:
+                  - /url: /emails
+                  - img [ref=e121]
+                  - generic [ref=e124]: Email Templates
+                - link "Theme" [ref=e126] [cursor=pointer]:
+                  - /url: /theme
+                  - img [ref=e127]
+                  - generic [ref=e132]: Theme
+            - link "Help" [ref=e134] [cursor=pointer]:
+              - /url: /help
+              - img [ref=e135]
+              - generic [ref=e138]: Help
+    - generic [ref=e140]:
+      - generic [ref=e142]:
+        - generic [ref=e143]:
+          - heading "Administer Templates" [level=6] [ref=e145]
+          - generic [ref=e147]:
+            - button [ref=e149] [cursor=pointer]:
+              - img [ref=e151]
+            - link [ref=e155] [cursor=pointer]:
+              - /url: /templates/library
+              - img [ref=e157]
+            - button [ref=e161] [cursor=pointer]:
+              - img [ref=e163]
+        - generic [ref=e167]:
+          - toolbar [ref=e168]:
+            - generic [ref=e171]:
+              - img [ref=e173]
+              - textbox "Search" [ref=e176]
+          - table [ref=e178]:
+            - rowgroup [ref=e179]:
+              - row "Type Group Description Actions" [ref=e180]:
+                - columnheader "Type" [ref=e181]:
+                  - generic [ref=e182] [cursor=pointer]:
+                    - text: Type
+                    - img [ref=e183]
+                - columnheader "Group" [ref=e186]:
+                  - generic [ref=e187] [cursor=pointer]:
+                    - text: Group
+                    - img [ref=e188]
+                - columnheader "Description" [ref=e191]:
+                  - generic [ref=e192] [cursor=pointer]:
+                    - text: Description
+                    - img [ref=e193]
+                - columnheader "Actions" [ref=e196]
+            - rowgroup [ref=e197]:
+              - row "MCP-Daily-Vehicle-1777245151468 Daily vehicle pre-trip inspection" [ref=e198] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777245151468" [ref=e199]
+                - cell [ref=e200]
+                - cell "Daily vehicle pre-trip inspection" [ref=e201]
+                - cell [ref=e202]:
+                  - button [ref=e204]:
+                    - img [ref=e206]
+                  - button [ref=e210]:
+                    - img [ref=e212]
+                  - button [ref=e217]:
+                    - img [ref=e219]
+              - row "MCP-Daily-Vehicle-1777245130269 Daily vehicle pre-trip inspection" [ref=e222] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777245130269" [ref=e223]
+                - cell [ref=e224]
+                - cell "Daily vehicle pre-trip inspection" [ref=e225]
+                - cell [ref=e226]:
+                  - button [ref=e228]:
+                    - img [ref=e230]
+                  - button [ref=e234]:
+                    - img [ref=e236]
+                  - button [ref=e241]:
+                    - img [ref=e243]
+              - row "MCP-Daily-Vehicle-1777245048581 Daily vehicle pre-trip inspection" [ref=e246] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777245048581" [ref=e247]
+                - cell [ref=e248]
+                - cell "Daily vehicle pre-trip inspection" [ref=e249]
+                - cell [ref=e250]:
+                  - button [ref=e252]:
+                    - img [ref=e254]
+                  - button [ref=e258]:
+                    - img [ref=e260]
+                  - button [ref=e265]:
+                    - img [ref=e267]
+              - row "MCP-Daily-Vehicle-1777244980118 Daily vehicle pre-trip inspection" [ref=e270] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244980118" [ref=e271]
+                - cell [ref=e272]
+                - cell "Daily vehicle pre-trip inspection" [ref=e273]
+                - cell [ref=e274]:
+                  - button [ref=e276]:
+                    - img [ref=e278]
+                  - button [ref=e282]:
+                    - img [ref=e284]
+                  - button [ref=e289]:
+                    - img [ref=e291]
+              - row "MCP-Daily-Vehicle-1777244825200 Daily vehicle pre-trip inspection" [ref=e294] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244825200" [ref=e295]
+                - cell [ref=e296]
+                - cell "Daily vehicle pre-trip inspection" [ref=e297]
+                - cell [ref=e298]:
+                  - button [ref=e300]:
+                    - img [ref=e302]
+                  - button [ref=e306]:
+                    - img [ref=e308]
+                  - button [ref=e313]:
+                    - img [ref=e315]
+              - row "MCP-Daily-Vehicle-1777244760812 Daily vehicle pre-trip inspection" [ref=e318] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244760812" [ref=e319]
+                - cell [ref=e320]
+                - cell "Daily vehicle pre-trip inspection" [ref=e321]
+                - cell [ref=e322]:
+                  - button [ref=e324]:
+                    - img [ref=e326]
+                  - button [ref=e330]:
+                    - img [ref=e332]
+                  - button [ref=e337]:
+                    - img [ref=e339]
+              - row "MCP-Daily-Vehicle-1777244605190 Daily vehicle pre-trip inspection" [ref=e342] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244605190" [ref=e343]
+                - cell [ref=e344]
+                - cell "Daily vehicle pre-trip inspection" [ref=e345]
+                - cell [ref=e346]:
+                  - button [ref=e348]:
+                    - img [ref=e350]
+                  - button [ref=e354]:
+                    - img [ref=e356]
+                  - button [ref=e361]:
+                    - img [ref=e363]
+              - row "MCP-Daily-Vehicle-1777244543301 Daily vehicle pre-trip inspection" [ref=e366] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244543301" [ref=e367]
+                - cell [ref=e368]
+                - cell "Daily vehicle pre-trip inspection" [ref=e369]
+                - cell [ref=e370]:
+                  - button [ref=e372]:
+                    - img [ref=e374]
+                  - button [ref=e378]:
+                    - img [ref=e380]
+                  - button [ref=e385]:
+                    - img [ref=e387]
+              - row "MCP-Daily-Vehicle-1777244429371 Daily vehicle pre-trip inspection" [ref=e390] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244429371" [ref=e391]
+                - cell [ref=e392]
+                - cell "Daily vehicle pre-trip inspection" [ref=e393]
+                - cell [ref=e394]:
+                  - button [ref=e396]:
+                    - img [ref=e398]
+                  - button [ref=e402]:
+                    - img [ref=e404]
+                  - button [ref=e409]:
+                    - img [ref=e411]
+              - row "MCP-Daily-Vehicle-1777244401433 Daily vehicle pre-trip inspection" [ref=e414] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244401433" [ref=e415]
+                - cell [ref=e416]
+                - cell "Daily vehicle pre-trip inspection" [ref=e417]
+                - cell [ref=e418]:
+                  - button [ref=e420]:
+                    - img [ref=e422]
+                  - button [ref=e426]:
+                    - img [ref=e428]
+                  - button [ref=e433]:
+                    - img [ref=e435]
+              - row "MCP-Daily-Vehicle-1777244194236 Daily vehicle pre-trip inspection" [ref=e438] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244194236" [ref=e439]
+                - cell [ref=e440]
+                - cell "Daily vehicle pre-trip inspection" [ref=e441]
+                - cell [ref=e442]:
+                  - button [ref=e444]:
+                    - img [ref=e446]
+                  - button [ref=e450]:
+                    - img [ref=e452]
+                  - button [ref=e457]:
+                    - img [ref=e459]
+              - row "MCP-Daily-Vehicle-1777244162418 Daily vehicle pre-trip inspection" [ref=e462] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244162418" [ref=e463]
+                - cell [ref=e464]
+                - cell "Daily vehicle pre-trip inspection" [ref=e465]
+                - cell [ref=e466]:
+                  - button [ref=e468]:
+                    - img [ref=e470]
+                  - button [ref=e474]:
+                    - img [ref=e476]
+                  - button [ref=e481]:
+                    - img [ref=e483]
+              - row "MCP-Daily-Vehicle-1777244098084 Daily vehicle pre-trip inspection" [ref=e486] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244098084" [ref=e487]
+                - cell [ref=e488]
+                - cell "Daily vehicle pre-trip inspection" [ref=e489]
+                - cell [ref=e490]:
+                  - button [ref=e492]:
+                    - img [ref=e494]
+                  - button [ref=e498]:
+                    - img [ref=e500]
+                  - button [ref=e505]:
+                    - img [ref=e507]
+              - row "MCP-Daily-Vehicle-1777244065167 Daily vehicle pre-trip inspection" [ref=e510] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244065167" [ref=e511]
+                - cell [ref=e512]
+                - cell "Daily vehicle pre-trip inspection" [ref=e513]
+                - cell [ref=e514]:
+                  - button [ref=e516]:
+                    - img [ref=e518]
+                  - button [ref=e522]:
+                    - img [ref=e524]
+                  - button [ref=e529]:
+                    - img [ref=e531]
+              - row "MCP-Daily-Vehicle-1777244035702 Daily vehicle pre-trip inspection" [ref=e534] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244035702" [ref=e535]
+                - cell [ref=e536]
+                - cell "Daily vehicle pre-trip inspection" [ref=e537]
+                - cell [ref=e538]:
+                  - button [ref=e540]:
+                    - img [ref=e542]
+                  - button [ref=e546]:
+                    - img [ref=e548]
+                  - button [ref=e553]:
+                    - img [ref=e555]
+              - row "MCP-Daily-Vehicle-1777244013532 Daily vehicle pre-trip inspection" [ref=e558] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777244013532" [ref=e559]
+                - cell [ref=e560]
+                - cell "Daily vehicle pre-trip inspection" [ref=e561]
+                - cell [ref=e562]:
+                  - button [ref=e564]:
+                    - img [ref=e566]
+                  - button [ref=e570]:
+                    - img [ref=e572]
+                  - button [ref=e577]:
+                    - img [ref=e579]
+              - row "MCP-Daily-Vehicle-1777243698769 Daily vehicle pre-trip inspection" [ref=e582] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777243698769" [ref=e583]
+                - cell [ref=e584]
+                - cell "Daily vehicle pre-trip inspection" [ref=e585]
+                - cell [ref=e586]:
+                  - button [ref=e588]:
+                    - img [ref=e590]
+                  - button [ref=e594]:
+                    - img [ref=e596]
+                  - button [ref=e601]:
+                    - img [ref=e603]
+              - row "MCP-Daily-Vehicle-1777243677909 Daily vehicle pre-trip inspection" [ref=e606] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777243677909" [ref=e607]
+                - cell [ref=e608]
+                - cell "Daily vehicle pre-trip inspection" [ref=e609]
+                - cell [ref=e610]:
+                  - button [ref=e612]:
+                    - img [ref=e614]
+                  - button [ref=e618]:
+                    - img [ref=e620]
+                  - button [ref=e625]:
+                    - img [ref=e627]
+              - row "MCP-Daily-Vehicle-1777243442440 Daily vehicle pre-trip inspection" [ref=e630] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777243442440" [ref=e631]
+                - cell [ref=e632]
+                - cell "Daily vehicle pre-trip inspection" [ref=e633]
+                - cell [ref=e634]:
+                  - button [ref=e636]:
+                    - img [ref=e638]
+                  - button [ref=e642]:
+                    - img [ref=e644]
+                  - button [ref=e649]:
+                    - img [ref=e651]
+              - row "MCP-Daily-Vehicle-1777243409566 Daily vehicle pre-trip inspection" [ref=e654] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777243409566" [ref=e655]
+                - cell [ref=e656]
+                - cell "Daily vehicle pre-trip inspection" [ref=e657]
+                - cell [ref=e658]:
+                  - button [ref=e660]:
+                    - img [ref=e662]
+                  - button [ref=e666]:
+                    - img [ref=e668]
+                  - button [ref=e673]:
+                    - img [ref=e675]
+              - row "MCP-Daily-Vehicle-1777243180558 Daily vehicle pre-trip inspection" [ref=e678] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777243180558" [ref=e679]
+                - cell [ref=e680]
+                - cell "Daily vehicle pre-trip inspection" [ref=e681]
+                - cell [ref=e682]:
+                  - button [ref=e684]:
+                    - img [ref=e686]
+                  - button [ref=e690]:
+                    - img [ref=e692]
+                  - button [ref=e697]:
+                    - img [ref=e699]
+              - row "MCP-Daily-Vehicle-1777243149601 Daily vehicle pre-trip inspection" [ref=e702] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777243149601" [ref=e703]
+                - cell [ref=e704]
+                - cell "Daily vehicle pre-trip inspection" [ref=e705]
+                - cell [ref=e706]:
+                  - button [ref=e708]:
+                    - img [ref=e710]
+                  - button [ref=e714]:
+                    - img [ref=e716]
+                  - button [ref=e721]:
+                    - img [ref=e723]
+              - row "MCP-Daily-Vehicle-1777243015822 Daily vehicle pre-trip inspection" [ref=e726] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777243015822" [ref=e727]
+                - cell [ref=e728]
+                - cell "Daily vehicle pre-trip inspection" [ref=e729]
+                - cell [ref=e730]:
+                  - button [ref=e732]:
+                    - img [ref=e734]
+                  - button [ref=e738]:
+                    - img [ref=e740]
+                  - button [ref=e745]:
+                    - img [ref=e747]
+              - row "MCP-Daily-Vehicle-1777242984218 Daily vehicle pre-trip inspection" [ref=e750] [cursor=pointer]:
+                - cell "MCP-Daily-Vehicle-1777242984218" [ref=e751]
+                - cell [ref=e752]
+                - cell "Daily vehicle pre-trip inspection" [ref=e753]
+                - cell [ref=e754]:
+                  - button [ref=e756]:
+                    - img [ref=e758]
+                  - button [ref=e762]:
+                    - img [ref=e764]
+                  - button [ref=e769]:
+                    - img [ref=e771]
+              - row "MCP-E2E-Multi-1777242900600 Multi-widget E2E template" [ref=e774] [cursor=pointer]:
+                - cell "MCP-E2E-Multi-1777242900600" [ref=e775]
+                - cell [ref=e776]
+                - cell "Multi-widget E2E template" [ref=e777]
+                - cell [ref=e778]:
+                  - button [ref=e780]:
+                    - img [ref=e782]
+                  - button [ref=e786]:
+                    - img [ref=e788]
+                  - button [ref=e793]:
+                    - img [ref=e795]
+          - toolbar [ref=e799]:
+            - generic [ref=e800]:
+              - generic [ref=e802]: "Rows per page:"
+              - generic [ref=e806] [cursor=pointer]:
+                - generic [ref=e807]: "25"
+                - img [ref=e809]
+            - generic [ref=e813]: 1-25 of 150
+            - generic [ref=e814]:
+              - button "First page" [disabled]:
+                - generic:
+                  - img
+              - button "Previous page" [disabled]:
+                - generic:
+                  - img
+              - button "Next page" [ref=e815] [cursor=pointer]:
+                - img [ref=e817]
+              - button "Last page" [ref=e820] [cursor=pointer]:
+                - img [ref=e822]
+      - complementary [ref=e825]:
+        - generic [ref=e826]:
+          - generic [ref=e827]:
+            - heading "Help" [level=6] [ref=e828]:
+              - img [ref=e829]
+              - text: Help
+            - button "Close Help" [ref=e832] [cursor=pointer]:
+              - img [ref=e834]
+          - generic [ref=e837]:
+            - paragraph [ref=e838]: "Select a topic:"
+            - generic [ref=e839]:
+              - paragraph [ref=e842] [cursor=pointer]:
+                - generic [ref=e843]:
+                  - paragraph [ref=e844]: Pricing & Plans
+                  - paragraph [ref=e845]: Sagittis congue augue egestas undo volutpat magna dapibus suscipit egestas magna ipsum undo vitae purus congue efficitur et ipsum primis in cubilia laoreet augue egestas luctus donec ipsum curabitur
+              - separator [ref=e846]
+              - paragraph [ref=e849] [cursor=pointer]:
+                - generic [ref=e850]:
+                  - paragraph [ref=e851]: Template Overview
+                  - paragraph [ref=e852]: Find out your purchasing stuff
+              - separator [ref=e853]
+              - paragraph [ref=e856] [cursor=pointer]:
+                - generic [ref=e857]:
+                  - paragraph [ref=e858]: Admin Checklist
+                  - paragraph [ref=e859]: How to administer checklists
+              - separator [ref=e860]
+              - paragraph [ref=e863] [cursor=pointer]:
+                - generic [ref=e864]:
+                  - paragraph [ref=e865]: Admin Checklist html
+                  - paragraph [ref=e866]: How to administer templates
+              - separator [ref=e867]
+              - paragraph [ref=e870] [cursor=pointer]:
+                - generic [ref=e871]:
+                  - paragraph [ref=e872]: Admin checklist embed
+                  - paragraph [ref=e873]: Test embed rendering
+              - separator [ref=e874]
+      - button "Help" [ref=e875] [cursor=pointer]:
+        - img [ref=e877]

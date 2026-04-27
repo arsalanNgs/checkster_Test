@@ -1,0 +1,150 @@
+- main [ref=e4]:
+  - generic [ref=e5]:
+    - navigation [ref=e7]:
+      - link "All6" [ref=e8] [cursor=pointer]:
+        - /url: "#?"
+      - link "Passed0" [ref=e9] [cursor=pointer]:
+        - /url: "#?q=s%3Apassed"
+      - link "Failed6" [ref=e10] [cursor=pointer]:
+        - /url: "#?q=s%3Afailed"
+        - img [ref=e11]
+        - text: Failed6
+      - link "Flaky0" [ref=e13] [cursor=pointer]:
+        - /url: "#?q=s%3Aflaky"
+      - link "Skipped0" [ref=e14] [cursor=pointer]:
+        - /url: "#?q=s%3Askipped"
+      - link "Speedboard" [ref=e15] [cursor=pointer]:
+        - /url: "#?speedboard"
+        - img [ref=e16]
+      - button "Settings" [ref=e18] [cursor=pointer]:
+        - img [ref=e19]
+    - generic [ref=e21]:
+      - img
+      - textbox "Search tests" [ref=e22]
+  - generic [ref=e24]:
+    - generic [ref=e26]: "Project: chromium"
+    - generic [ref=e28]: 4/27/2026, 4:53:45 AM
+    - generic [ref=e29]: "Total time: 7.0m"
+  - generic [ref=e30]:
+    - button "manage/templates/Templates/daily-life-scenarios.spec.ts" [expanded] [ref=e31] [cursor=pointer]:
+      - img [ref=e32]
+      - text: manage/templates/Templates/daily-life-scenarios.spec.ts
+    - region [ref=e34]:
+      - list [ref=e35]:
+        - listitem [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]:
+              - img [ref=e40]
+              - generic [ref=e42]:
+                - 'link "Templates — daily-life end-to-end scenarios › TC-TPL-DAILY-001: Vehicle pre-trip inspection (Heading + Question/Text + Yes/No with Yes & No follow-ups + Signature)" [ref=e43] [cursor=pointer]':
+                  - /url: "#?testId=29f42c15ac84f7a0d256-1af6cd6d37514dda5b29"
+                - generic [ref=e46] [cursor=pointer]: chromium
+            - generic [ref=e47]: 1.0m
+          - generic [ref=e49]:
+            - link "manage/templates/Templates/daily-life-scenarios.spec.ts:100" [ref=e50] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-1af6cd6d37514dda5b29"
+              - generic [ref=e51]: manage/templates/Templates/daily-life-scenarios.spec.ts:100
+            - link "View Trace" [ref=e52] [cursor=pointer]:
+              - /url: http://localhost:9323/trace/index.html?trace=file:///C:/Users/arsal/.gemini/antigravity/scratch/checkster-automation/test-results/manage-templates-Templates-8a2a8-es-No-follow-ups-Signature--chromium-retry1/trace.zip
+              - img [ref=e53]
+              - generic [ref=e55]: View Trace
+        - listitem [ref=e56]:
+          - generic [ref=e57]:
+            - generic [ref=e58]:
+              - img [ref=e60]
+              - generic [ref=e62]:
+                - 'link "Templates — daily-life end-to-end scenarios › TC-TPL-DAILY-002: Restaurant opening checklist (Heading + Question/Text + Yes/No with Yes & No follow-ups + Notification surface)" [ref=e63] [cursor=pointer]':
+                  - /url: "#?testId=29f42c15ac84f7a0d256-b6534e1512847c2041f7"
+                - generic [ref=e66] [cursor=pointer]: chromium
+            - generic [ref=e67]: 1.0m
+          - generic [ref=e69]:
+            - link "manage/templates/Templates/daily-life-scenarios.spec.ts:187" [ref=e70] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-b6534e1512847c2041f7"
+              - generic [ref=e71]: manage/templates/Templates/daily-life-scenarios.spec.ts:187
+            - link "View video" [ref=e72] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-b6534e1512847c2041f7&run=1&anchor=attachment-video"
+              - img [ref=e73]
+            - link "View Trace" [ref=e75] [cursor=pointer]:
+              - /url: http://localhost:9323/trace/index.html?trace=http://localhost:9323/data/9eefb71f47aa910aa8f893dce830482fea31c3bf.zip
+              - img [ref=e76]
+              - generic [ref=e78]: View Trace
+        - listitem [ref=e79]:
+          - generic [ref=e80]:
+            - generic [ref=e81]:
+              - img [ref=e83]
+              - generic [ref=e85]:
+                - 'link "Templates — daily-life end-to-end scenarios › TC-TPL-DAILY-003: Office cleaning verification (two Yes/No widgets, each with both Yes & No follow-ups + RichText surface)" [ref=e86] [cursor=pointer]':
+                  - /url: "#?testId=29f42c15ac84f7a0d256-c0c8dd6c9fde60eb6fd7"
+                - generic [ref=e89] [cursor=pointer]: chromium
+            - generic [ref=e90]: 1.0m
+          - generic [ref=e92]:
+            - link "manage/templates/Templates/daily-life-scenarios.spec.ts:249" [ref=e93] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-c0c8dd6c9fde60eb6fd7"
+              - generic [ref=e94]: manage/templates/Templates/daily-life-scenarios.spec.ts:249
+            - link "View video" [ref=e95] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-c0c8dd6c9fde60eb6fd7&run=1&anchor=attachment-video"
+              - img [ref=e96]
+            - link "View Trace" [ref=e98] [cursor=pointer]:
+              - /url: http://localhost:9323/trace/index.html?trace=http://localhost:9323/data/beef930033e435dfe4015a05ea43f9adbd0e1067.zip
+              - img [ref=e99]
+              - generic [ref=e101]: View Trace
+        - listitem [ref=e102]:
+          - generic [ref=e103]:
+            - generic [ref=e104]:
+              - img [ref=e106]
+              - generic [ref=e108]:
+                - 'link "Templates — daily-life end-to-end scenarios › TC-TPL-DAILY-004: Daily health symptom tracker (Question/Text + Question/Number + Question/Date + Yes/No with both follow-ups + Resource surface)" [ref=e109] [cursor=pointer]':
+                  - /url: "#?testId=29f42c15ac84f7a0d256-808d37a7d105795ae844"
+                - generic [ref=e112] [cursor=pointer]: chromium
+            - generic [ref=e113]: 1.0m
+          - generic [ref=e115]:
+            - link "manage/templates/Templates/daily-life-scenarios.spec.ts:324" [ref=e116] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-808d37a7d105795ae844"
+              - generic [ref=e117]: manage/templates/Templates/daily-life-scenarios.spec.ts:324
+            - link "View video" [ref=e118] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-808d37a7d105795ae844&run=1&anchor=attachment-video"
+              - img [ref=e119]
+            - link "View Trace" [ref=e121] [cursor=pointer]:
+              - /url: http://localhost:9323/trace/index.html?trace=file:///C:/Users/arsal/.gemini/antigravity/scratch/checkster-automation/test-results/manage-templates-Templates-0218b-ollow-ups-Resource-surface--chromium-retry1/trace.zip
+              - img [ref=e122]
+              - generic [ref=e124]: View Trace
+        - listitem [ref=e125]:
+          - generic [ref=e126]:
+            - generic [ref=e127]:
+              - img [ref=e129]
+              - generic [ref=e131]:
+                - 'link "Templates — daily-life end-to-end scenarios › TC-TPL-DAILY-005: Construction site morning toolbox talk (Question/Text + Question/Number + Question/Rating + Yes/No with both follow-ups + Image + Signature surface)" [ref=e132] [cursor=pointer]':
+                  - /url: "#?testId=29f42c15ac84f7a0d256-70cc86c3337638f3e101"
+                - generic [ref=e135] [cursor=pointer]: chromium
+            - generic [ref=e136]: 1.0m
+          - generic [ref=e138]:
+            - link "manage/templates/Templates/daily-life-scenarios.spec.ts:388" [ref=e139] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-70cc86c3337638f3e101"
+              - generic [ref=e140]: manage/templates/Templates/daily-life-scenarios.spec.ts:388
+            - link "View video" [ref=e141] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-70cc86c3337638f3e101&run=1&anchor=attachment-video"
+              - img [ref=e142]
+            - link "View Trace" [ref=e144] [cursor=pointer]:
+              - /url: http://localhost:9323/trace/index.html?trace=http://localhost:9323/data/5b46e63618aa0d1208949050104ddb47f2434f34.zip
+              - img [ref=e145]
+              - generic [ref=e147]: View Trace
+        - listitem [ref=e148]:
+          - generic [ref=e149]:
+            - generic [ref=e150]:
+              - img [ref=e152]
+              - generic [ref=e154]:
+                - 'link "Templates — daily-life end-to-end scenarios › TC-TPL-DAILY-006: Health & safety awareness notice (full static palette surface + Question + Yes/No with Yes & No follow-ups)" [ref=e155] [cursor=pointer]':
+                  - /url: "#?testId=29f42c15ac84f7a0d256-73309adcaa022434262b"
+                - generic [ref=e158] [cursor=pointer]: chromium
+            - generic [ref=e159]: 1.0m
+          - generic [ref=e161]:
+            - link "manage/templates/Templates/daily-life-scenarios.spec.ts:454" [ref=e162] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-73309adcaa022434262b"
+              - generic [ref=e163]: manage/templates/Templates/daily-life-scenarios.spec.ts:454
+            - link "View video" [ref=e164] [cursor=pointer]:
+              - /url: "#?testId=29f42c15ac84f7a0d256-73309adcaa022434262b&run=1&anchor=attachment-video"
+              - img [ref=e165]
+            - link "View Trace" [ref=e167] [cursor=pointer]:
+              - /url: http://localhost:9323/trace/index.html?trace=http://localhost:9323/data/73d7a176116a2ede591ec96401e1de21b6bb83fb.zip
+              - img [ref=e168]
+              - generic [ref=e170]: View Trace

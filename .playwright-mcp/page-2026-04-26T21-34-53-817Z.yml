@@ -1,0 +1,188 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - toolbar [ref=e6]:
+      - button [ref=e7] [cursor=pointer]:
+        - img [ref=e9]
+      - link "Logo" [ref=e12] [cursor=pointer]:
+        - /url: /
+        - img "Logo"
+      - button [ref=e14] [cursor=pointer]:
+        - img [ref=e16]:
+          - img [ref=e17]
+    - complementary [ref=e18]:
+      - navigation [ref=e20]:
+        - navigation [ref=e22]:
+          - navigation [ref=e23]:
+            - link "Home" [ref=e25] [cursor=pointer]:
+              - /url: /dashboard/home
+              - img [ref=e26]
+              - generic [ref=e29]: Home
+            - link "Checklists" [ref=e31] [cursor=pointer]:
+              - /url: /checklists
+              - img [ref=e32]
+              - generic [ref=e35]: Checklists
+            - navigation "Manage" [ref=e36]:
+              - button "Toggle Manage" [expanded] [ref=e37] [cursor=pointer]:
+                - img [ref=e38]
+                - generic [ref=e41]: Manage
+                - img [ref=e42]
+              - navigation [ref=e48]:
+                - link "Templates" [ref=e50] [cursor=pointer]:
+                  - /url: /templates
+                  - img [ref=e51]
+                  - generic [ref=e54]: Templates
+                - link "Schedules" [ref=e56] [cursor=pointer]:
+                  - /url: /schedules
+                  - img [ref=e57]
+                  - generic [ref=e62]: Schedules
+                - link "Groups" [ref=e64] [cursor=pointer]:
+                  - /url: /TemplateGroups
+                  - img [ref=e65]
+                  - generic [ref=e68]: Groups
+                - link "Reports" [ref=e70] [cursor=pointer]:
+                  - /url: /Report
+                  - img [ref=e71]
+                  - generic [ref=e74]: Reports
+            - navigation "Settings" [ref=e75]:
+              - button "Toggle Settings" [expanded] [ref=e76] [cursor=pointer]:
+                - img [ref=e77]
+                - generic [ref=e81]: Settings
+                - img [ref=e82]
+              - navigation [ref=e88]:
+                - link "Organisation" [ref=e90] [cursor=pointer]:
+                  - /url: /settings/org
+                  - img [ref=e91]
+                  - generic [ref=e94]: Organisation
+                - link "User Admin" [ref=e96] [cursor=pointer]:
+                  - /url: /users
+                  - img [ref=e97]
+                  - generic [ref=e105]: User Admin
+                - link "Locations" [ref=e107] [cursor=pointer]:
+                  - /url: /locations
+                  - img [ref=e108]
+                  - generic [ref=e111]: Locations
+                - link "Dashboards" [ref=e113] [cursor=pointer]:
+                  - /url: /dashboards
+                  - img [ref=e114]
+                  - generic [ref=e117]: Dashboards
+                - link "Email Templates" [ref=e119] [cursor=pointer]:
+                  - /url: /emails
+                  - img [ref=e120]
+                  - generic [ref=e123]: Email Templates
+            - link "Help" [ref=e125] [cursor=pointer]:
+              - /url: /help
+              - img [ref=e126]
+              - generic [ref=e129]: Help
+    - generic [ref=e131]:
+      - group [ref=e132]:
+        - heading "Default Dashboard" [level=3] [ref=e133]
+        - button "Edit Dashboard" [ref=e134] [cursor=pointer]:
+          - generic [ref=e135]:
+            - img [ref=e137]
+            - text: Edit Dashboard
+      - generic [ref=e142]:
+        - group [ref=e148]:
+          - heading "Pie Chart Widget" [level=6] [ref=e149]
+        - generic [ref=e156]:
+          - group [ref=e159]:
+            - heading "Customer Satisfaction Rating" [level=6] [ref=e160]
+          - paragraph [ref=e165]: No data available
+        - generic [ref=e168]:
+          - group [ref=e171]:
+            - heading "Donut Chart Widget" [level=6] [ref=e172]
+          - paragraph [ref=e177]: No data available
+        - generic [ref=e180]:
+          - group [ref=e183]:
+            - heading "Stat Widgetasdfasfdsa" [level=6] [ref=e184]
+          - generic [ref=e187]:
+            - heading "0" [level=3] [ref=e188]
+            - paragraph [ref=e189]: Loading...
+        - generic [ref=e192]:
+          - group [ref=e195]:
+            - heading "Text Widget" [level=6] [ref=e196]
+          - generic [ref=e199]:
+            - paragraph [ref=e200]: asdfas asdf as gfasdg asdgsdf gsdgf sd ghsdg sfhdfgh dfgh dfg hdfgh fdsh dfh dfgh dfh dfgh dfh gfg
+            - paragraph [ref=e201]: test
+            - paragraph [ref=e202]: length
+            - heading "for" [level=1] [ref=e203]
+            - list [ref=e204]:
+              - listitem [ref=e205]: craze
+            - paragraph [ref=e206]: scroll
+            - paragraph [ref=e207]: behavbious
+            - list [ref=e208]:
+              - listitem [ref=e209]: list
+              - listitem [ref=e210]: sd
+              - listitem [ref=e211]: df
+              - listitem [ref=e212]: f
+              - listitem [ref=e213]: fsd
+            - paragraph [ref=e214]:
+              - link "interactive link" [ref=e215] [cursor=pointer]:
+                - /url: https://google.com/
+            - paragraph [ref=e216]: <img src="https://uat.checkster.app/img/logo_color.svg" />
+        - generic [ref=e219]:
+          - group [ref=e222]:
+            - heading "Text Widget" [level=6] [ref=e223]
+          - heading "50" [level=1] [ref=e227]
+        - generic [ref=e230]:
+          - group [ref=e233]:
+            - heading "Donut Chart Widget" [level=6] [ref=e234]
+          - paragraph [ref=e239]: No data available
+        - generic [ref=e242]:
+          - group [ref=e245]:
+            - heading "Dig Satisfaction" [level=6] [ref=e246]
+          - generic [ref=e249]:
+            - heading "0" [level=3] [ref=e250]
+            - paragraph [ref=e251]: Loading...
+        - generic [ref=e254]:
+          - group [ref=e257]:
+            - heading "Chart Widget" [level=6] [ref=e258]
+          - paragraph [ref=e263]: No data available
+        - generic [ref=e266]:
+          - group [ref=e269]:
+            - heading "New Widget" [level=6] [ref=e270]
+          - paragraph [ref=e275]: No data available
+        - generic [ref=e278]:
+          - group [ref=e281]:
+            - heading "New Widget" [level=6] [ref=e282]
+          - generic [ref=e285]:
+            - heading "0" [level=3] [ref=e286]
+            - paragraph [ref=e287]: Loading...
+        - generic [ref=e290]:
+          - group [ref=e293]:
+            - heading "New Widget" [level=6] [ref=e294]
+          - paragraph [ref=e299]: No data available
+        - generic [ref=e302]:
+          - group [ref=e305]:
+            - heading "New Widget" [level=6] [ref=e306]
+          - paragraph [ref=e311]: No data available
+        - generic [ref=e314]:
+          - group [ref=e317]:
+            - heading "New Widget" [level=6] [ref=e318]
+          - paragraph [ref=e323]: No data available
+        - generic [ref=e326]:
+          - group [ref=e329]:
+            - heading "New Widget" [level=6] [ref=e330]
+          - paragraph [ref=e335]: No data available
+        - generic [ref=e338]:
+          - group [ref=e341]:
+            - heading "New Widget json test" [level=6] [ref=e342]
+          - paragraph [ref=e347]: No data available
+        - generic [ref=e350]:
+          - group [ref=e353]:
+            - heading "New Widget ttse" [level=6] [ref=e354]
+          - paragraph [ref=e359]: No data available
+      - complementary [ref=e360]:
+        - generic [ref=e361]:
+          - generic [ref=e362]:
+            - heading "Help" [level=6] [ref=e363]:
+              - img [ref=e364]
+              - text: Help
+            - button "Close Help" [ref=e367] [cursor=pointer]:
+              - img [ref=e369]
+          - generic [ref=e372]:
+            - paragraph [ref=e373]: No help available for this page.
+            - link "Browse All Help Topics" [ref=e374] [cursor=pointer]:
+              - /url: /help
+              - generic [ref=e375]:
+                - img [ref=e377]
+                - text: Browse All Help Topics

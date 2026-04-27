@@ -1,0 +1,274 @@
+- main [ref=e8]:
+  - generic [ref=e9]:
+    - toolbar [ref=e11]:
+      - button [ref=e12] [cursor=pointer]:
+        - img [ref=e14]
+      - link "Logo" [ref=e17] [cursor=pointer]:
+        - /url: /
+        - img "Logo" [ref=e18]
+      - button [ref=e20] [cursor=pointer]:
+        - img [ref=e22]:
+          - img [ref=e23]
+    - complementary [ref=e24]:
+      - navigation [ref=e26]:
+        - navigation [ref=e28]:
+          - navigation [ref=e29]:
+            - link "Home" [ref=e31] [cursor=pointer]:
+              - /url: /dashboard/home
+              - img [ref=e32]
+              - generic [ref=e35]: Home
+            - link "Checklists" [ref=e37] [cursor=pointer]:
+              - /url: /checklists
+              - img [ref=e38]
+              - generic [ref=e41]: Checklists
+            - navigation "Manage" [ref=e42]:
+              - button "Toggle Manage" [expanded] [ref=e43] [cursor=pointer]:
+                - img [ref=e44]
+                - generic [ref=e47]: Manage
+                - img [ref=e48]
+              - navigation [ref=e54]:
+                - link "Templates" [ref=e56] [cursor=pointer]:
+                  - /url: /templates
+                  - img [ref=e57]
+                  - generic [ref=e60]: Templates
+                - link "Schedules" [ref=e62] [cursor=pointer]:
+                  - /url: /schedules
+                  - img [ref=e63]
+                  - generic [ref=e68]: Schedules
+                - link "Groups" [ref=e70] [cursor=pointer]:
+                  - /url: /TemplateGroups
+                  - img [ref=e71]
+                  - generic [ref=e74]: Groups
+                - link "Reports" [ref=e76] [cursor=pointer]:
+                  - /url: /Report
+                  - img [ref=e77]
+                  - generic [ref=e80]: Reports
+            - navigation "Settings" [ref=e81]:
+              - button "Toggle Settings" [expanded] [ref=e82] [cursor=pointer]:
+                - img [ref=e83]
+                - generic [ref=e87]: Settings
+                - img [ref=e88]
+              - navigation [ref=e94]:
+                - link "Organisation" [ref=e96] [cursor=pointer]:
+                  - /url: /settings/org
+                  - img [ref=e97]
+                  - generic [ref=e100]: Organisation
+                - link "User Admin" [ref=e102] [cursor=pointer]:
+                  - /url: /users
+                  - img [ref=e103]
+                  - generic [ref=e111]: User Admin
+                - link "Locations" [ref=e113] [cursor=pointer]:
+                  - /url: /locations
+                  - img [ref=e114]
+                  - generic [ref=e117]: Locations
+                - link "Dashboards" [ref=e119] [cursor=pointer]:
+                  - /url: /dashboards
+                  - img [ref=e120]
+                  - generic [ref=e123]: Dashboards
+                - link "Email Templates" [ref=e125] [cursor=pointer]:
+                  - /url: /emails
+                  - img [ref=e126]
+                  - generic [ref=e129]: Email Templates
+                - link "Theme" [ref=e131] [cursor=pointer]:
+                  - /url: /theme
+                  - img [ref=e132]
+                  - generic [ref=e137]: Theme
+            - link "Help" [ref=e139] [cursor=pointer]:
+              - /url: /help
+              - img [ref=e140]
+              - generic [ref=e143]: Help
+    - generic [ref=e145]:
+      - generic [ref=e925]:
+        - generic [ref=e926]:
+          - generic [ref=e929]:
+            - heading "MCP E2E Template 1" [level=6] [ref=e930]
+            - button "Version 1" [ref=e932] [cursor=pointer]:
+              - button "Version 1" [ref=e934]:
+                - generic [ref=e936]: Version 1
+          - button [ref=e939] [cursor=pointer]:
+            - img [ref=e941]
+        - generic [ref=e944]:
+          - generic [ref=e945]:
+            - generic [ref=e947]:
+              - heading "Details" [level=6] [ref=e948]
+              - generic [ref=e950]:
+                - textbox "Name" [ref=e952]: MCP E2E Template 1
+                - generic: Name
+              - generic [ref=e954]:
+                - textbox "Description" [ref=e956]
+                - generic: Description
+              - generic [ref=e959]:
+                - generic [ref=e960] [cursor=pointer]:
+                  - textbox "Select Group" [ref=e961]
+                  - img [ref=e963]
+                - generic: Select Group
+              - group [ref=e966]:
+                - generic [ref=e969] [cursor=pointer]:
+                  - generic [ref=e970]:
+                    - checkbox "Require Location" [ref=e971]
+                    - img [ref=e972]
+                  - generic [ref=e975]: Require Location
+                - group [ref=e976]:
+                  - generic [ref=e979] [cursor=pointer]:
+                    - generic [ref=e980]:
+                      - checkbox "Available on Mobile" [ref=e981]
+                      - img [ref=e982]
+                    - generic [ref=e985]: Available on Mobile
+                  - button "If enabled, this template is synced to the mobile app." [ref=e987] [cursor=pointer]:
+                    - img [ref=e989]
+                - group [ref=e992]:
+                  - generic [ref=e995] [cursor=pointer]:
+                    - generic [ref=e996]:
+                      - checkbox "Available as Anonymous" [ref=e997]
+                      - img [ref=e998]
+                    - generic [ref=e1001]: Available as Anonymous
+                  - button "If enabled, this template can be completed anonymously via a shareable link." [ref=e1003] [cursor=pointer]:
+                    - img [ref=e1005]
+            - generic [ref=e1009]:
+              - heading "On Completion" [level=6] [ref=e1010]
+              - generic [ref=e1013]:
+                - generic [ref=e1014] [cursor=pointer]:
+                  - textbox "Email Template" [ref=e1015]: None
+                  - img [ref=e1017]
+                - generic: Email Template
+              - generic [ref=e1022]:
+                - generic [ref=e1023]:
+                  - textbox "Select Users" [disabled] [ref=e1024]
+                  - generic:
+                    - img
+                - generic: Select Users
+            - generic [ref=e1026]:
+              - heading "Testing" [level=6] [ref=e1027]
+              - generic [ref=e1029]:
+                - img "QR Code" [ref=e1031] [cursor=pointer]
+                - generic [ref=e1032]: Click or scan to test.
+          - separator [ref=e1033]
+          - generic [ref=e1035]:
+            - complementary [ref=e1036]:
+              - generic [ref=e1038]:
+                - group [ref=e1039]:
+                  - paragraph [ref=e1040]: Widget Library
+                  - button [ref=e1041] [cursor=pointer]:
+                    - img [ref=e1043]
+                - generic [ref=e1048]:
+                  - img [ref=e1050]
+                  - textbox "Search widgets" [ref=e1053]
+                  - group
+                - generic [ref=e1054]:
+                  - generic [ref=e1055]:
+                    - generic [ref=e1056]:
+                      - generic [ref=e1057]: Inputs
+                      - img [ref=e1058]
+                    - group [ref=e1065]:
+                      - generic [ref=e1066]:
+                        - img [ref=e1067]
+                        - paragraph [ref=e1070]: Question
+                        - img [ref=e1071]
+                      - generic [ref=e1074]:
+                        - img [ref=e1075]
+                        - paragraph [ref=e1078]: Yes/No
+                        - img [ref=e1079]
+                      - generic [ref=e1082]:
+                        - img [ref=e1083]
+                        - paragraph [ref=e1086]: Multiline Form
+                        - img [ref=e1087]
+                      - generic [ref=e1090]:
+                        - img [ref=e1091]
+                        - paragraph [ref=e1094]: Signature
+                        - img [ref=e1095]
+                  - generic [ref=e1098]:
+                    - generic [ref=e1099]:
+                      - generic [ref=e1100]: Static
+                      - img [ref=e1101]
+                    - group [ref=e1108]:
+                      - generic [ref=e1109]:
+                        - img [ref=e1110]
+                        - paragraph [ref=e1113]: Heading
+                        - img [ref=e1114]
+                      - generic [ref=e1117]:
+                        - img [ref=e1118]
+                        - paragraph [ref=e1121]: Image
+                        - img [ref=e1122]
+                      - generic [ref=e1125]:
+                        - img [ref=e1126]
+                        - paragraph [ref=e1129]: Text
+                        - img [ref=e1130]
+                      - generic [ref=e1133]:
+                        - img [ref=e1134]
+                        - paragraph [ref=e1137]: Resource
+                        - img [ref=e1138]
+                  - generic [ref=e1141]:
+                    - generic [ref=e1142]:
+                      - generic [ref=e1143]: Actions
+                      - img [ref=e1144]
+                    - group [ref=e1151]:
+                      - generic [ref=e1152]:
+                        - img [ref=e1153]
+                        - paragraph [ref=e1155]: Notification
+                        - img [ref=e1156]
+            - complementary [ref=e1159]:
+              - generic [ref=e1161]:
+                - generic [ref=e1162]:
+                  - img [ref=e1163]
+                  - strong [ref=e1166]: Question
+                - generic [ref=e1168]: Unsupported widget type.
+                - generic [ref=e1169]:
+                  - button "Save" [ref=e1170] [cursor=pointer]:
+                    - generic [ref=e1171]: Save
+                  - button "Cancel" [ref=e1172] [cursor=pointer]:
+                    - generic [ref=e1173]: Cancel
+            - generic [ref=e1174]:
+              - button [ref=e1175] [cursor=pointer]:
+                - img [ref=e1177]
+              - generic [ref=e1180]:
+                - img
+                - paragraph [ref=e1185]: Start
+              - group [ref=e1189]:
+                - button "Zoom out" [ref=e1191] [cursor=pointer]:
+                  - img [ref=e1193]
+                - button "100%" [ref=e1196] [cursor=pointer]:
+                  - generic [ref=e1197]: 100%
+                - button "Zoom in" [ref=e1199] [cursor=pointer]:
+                  - img [ref=e1201]
+                - button "Zoom to fit" [ref=e1206] [cursor=pointer]:
+                  - img [ref=e1208]
+                - button "Toggle fullscreen" [ref=e1212] [cursor=pointer]:
+                  - img [ref=e1214]
+      - complementary [ref=e830]:
+        - generic [ref=e831]:
+          - generic [ref=e832]:
+            - heading "Help" [level=6] [ref=e833]:
+              - img [ref=e834]
+              - text: Help
+            - button "Close Help" [ref=e837] [cursor=pointer]:
+              - img [ref=e839]
+          - generic [ref=e842]:
+            - paragraph [ref=e843]: "Select a topic:"
+            - generic [ref=e844]:
+              - paragraph [ref=e847] [cursor=pointer]:
+                - generic [ref=e848]:
+                  - paragraph [ref=e849]: Pricing & Plans
+                  - paragraph [ref=e850]: Sagittis congue augue egestas undo volutpat magna dapibus suscipit egestas magna ipsum undo vitae purus congue efficitur et ipsum primis in cubilia laoreet augue egestas luctus donec ipsum curabitur
+              - separator [ref=e851]
+              - paragraph [ref=e854] [cursor=pointer]:
+                - generic [ref=e855]:
+                  - paragraph [ref=e856]: Template Overview
+                  - paragraph [ref=e857]: Find out your purchasing stuff
+              - separator [ref=e858]
+              - paragraph [ref=e861] [cursor=pointer]:
+                - generic [ref=e862]:
+                  - paragraph [ref=e863]: Admin Checklist
+                  - paragraph [ref=e864]: How to administer checklists
+              - separator [ref=e865]
+              - paragraph [ref=e868] [cursor=pointer]:
+                - generic [ref=e869]:
+                  - paragraph [ref=e870]: Admin Checklist html
+                  - paragraph [ref=e871]: How to administer templates
+              - separator [ref=e872]
+              - paragraph [ref=e875] [cursor=pointer]:
+                - generic [ref=e876]:
+                  - paragraph [ref=e877]: Admin checklist embed
+                  - paragraph [ref=e878]: Test embed rendering
+              - separator [ref=e879]
+      - button "Help" [ref=e880] [cursor=pointer]:
+        - img [ref=e882]

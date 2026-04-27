@@ -1,0 +1,35 @@
+{
+  "name": "checkster-automation",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript automation suite for Checkster UAT",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:auth": "playwright test tests/auth/",
+    "test:templates": "playwright test tests/manage/templates/",
+    "test:chromium": "cross-env BROWSER=chromium playwright test",
+    "test:firefox": "cross-env BROWSER=firefox playwright test",
+    "test:webkit": "cross-env BROWSER=webkit playwright test",
+    "test:all-browsers": "cross-env BROWSER=all playwright test",
+    "test:report": "playwright test && npm run allure:generate && npm run allure:open",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results",
+    "clean": "rimraf allure-results allure-report test-results"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^20.12.0",
+    "allure-commandline": "^2.38.1",
+    "cross-env": "^7.0.3",
+    "playwright": "^1.59.1",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "allure-playwright": "^3.0.0",
+    "dotenv": "^16.4.5"
+  }
+}

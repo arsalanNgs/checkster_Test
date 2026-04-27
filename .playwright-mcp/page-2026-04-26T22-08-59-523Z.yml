@@ -1,0 +1,412 @@
+- main [ref=e8]:
+  - generic [ref=e9]:
+    - toolbar [ref=e11]:
+      - button [ref=e12] [cursor=pointer]:
+        - img [ref=e14]
+      - link "Logo" [ref=e17] [cursor=pointer]:
+        - /url: /
+        - img "Logo" [ref=e18]
+      - button [ref=e20] [cursor=pointer]:
+        - img [ref=e22]:
+          - img [ref=e23]
+    - complementary [ref=e24]:
+      - navigation [ref=e26]:
+        - navigation [ref=e28]:
+          - navigation [ref=e29]:
+            - link "Home" [ref=e31] [cursor=pointer]:
+              - /url: /dashboard/home
+              - img [ref=e32]
+              - generic [ref=e35]: Home
+            - link "Checklists" [ref=e37] [cursor=pointer]:
+              - /url: /checklists
+              - img [ref=e38]
+              - generic [ref=e41]: Checklists
+            - navigation "Manage" [ref=e42]:
+              - button "Toggle Manage" [expanded] [ref=e43] [cursor=pointer]:
+                - img [ref=e44]
+                - generic [ref=e47]: Manage
+                - img [ref=e48]
+              - navigation [ref=e54]:
+                - link "Templates" [ref=e56] [cursor=pointer]:
+                  - /url: /templates
+                  - img [ref=e57]
+                  - generic [ref=e60]: Templates
+                - link "Schedules" [ref=e62] [cursor=pointer]:
+                  - /url: /schedules
+                  - img [ref=e63]
+                  - generic [ref=e68]: Schedules
+                - link "Groups" [ref=e70] [cursor=pointer]:
+                  - /url: /TemplateGroups
+                  - img [ref=e71]
+                  - generic [ref=e74]: Groups
+                - link "Reports" [ref=e76] [cursor=pointer]:
+                  - /url: /Report
+                  - img [ref=e77]
+                  - generic [ref=e80]: Reports
+            - navigation "Settings" [ref=e81]:
+              - button "Toggle Settings" [expanded] [ref=e82] [cursor=pointer]:
+                - img [ref=e83]
+                - generic [ref=e87]: Settings
+                - img [ref=e88]
+              - navigation [ref=e94]:
+                - link "Organisation" [ref=e96] [cursor=pointer]:
+                  - /url: /settings/org
+                  - img [ref=e97]
+                  - generic [ref=e100]: Organisation
+                - link "User Admin" [ref=e102] [cursor=pointer]:
+                  - /url: /users
+                  - img [ref=e103]
+                  - generic [ref=e111]: User Admin
+                - link "Locations" [ref=e113] [cursor=pointer]:
+                  - /url: /locations
+                  - img [ref=e114]
+                  - generic [ref=e117]: Locations
+                - link "Dashboards" [ref=e119] [cursor=pointer]:
+                  - /url: /dashboards
+                  - img [ref=e120]
+                  - generic [ref=e123]: Dashboards
+                - link "Email Templates" [ref=e125] [cursor=pointer]:
+                  - /url: /emails
+                  - img [ref=e126]
+                  - generic [ref=e129]: Email Templates
+            - link "Help" [ref=e131] [cursor=pointer]:
+              - /url: /help
+              - img [ref=e132]
+              - generic [ref=e135]: Help
+    - generic [ref=e137]:
+      - generic [ref=e139]:
+        - generic [ref=e140]:
+          - heading "Administer Templates" [level=6] [ref=e142]
+          - generic [ref=e144]:
+            - button [ref=e146] [cursor=pointer]:
+              - img [ref=e148]
+            - link [ref=e152] [cursor=pointer]:
+              - /url: /templates/library
+              - img [ref=e154]
+            - button [ref=e158] [cursor=pointer]:
+              - img [ref=e160]
+        - generic [ref=e164]:
+          - toolbar [ref=e165]:
+            - generic [ref=e168]:
+              - img [ref=e170]
+              - textbox "Search" [ref=e173]
+          - table [ref=e175]:
+            - rowgroup [ref=e176]:
+              - row "Type Group Description Actions" [ref=e177]:
+                - columnheader "Type" [ref=e178]:
+                  - generic [ref=e179] [cursor=pointer]:
+                    - text: Type
+                    - img [ref=e180]
+                - columnheader "Group" [ref=e183]:
+                  - generic [ref=e184] [cursor=pointer]:
+                    - text: Group
+                    - img [ref=e185]
+                - columnheader "Description" [ref=e188]:
+                  - generic [ref=e189] [cursor=pointer]:
+                    - text: Description
+                    - img [ref=e190]
+                - columnheader "Actions" [ref=e193]
+            - rowgroup [ref=e194]:
+              - row "MCP-FLOW-Static-1777239772212" [ref=e195] [cursor=pointer]:
+                - cell "MCP-FLOW-Static-1777239772212" [ref=e196]
+                - cell [ref=e197]
+                - cell [ref=e198]
+                - cell [ref=e199]:
+                  - button [ref=e201]:
+                    - img [ref=e203]
+                  - button [ref=e207]:
+                    - img [ref=e209]
+                  - button [ref=e214]:
+                    - img [ref=e216]
+              - row "MCP-FLOW-MultiInput-1777239375643 TC-TPL-FLOW-001 multi-input flow" [ref=e219] [cursor=pointer]:
+                - cell "MCP-FLOW-MultiInput-1777239375643" [ref=e220]
+                - cell [ref=e221]
+                - cell "TC-TPL-FLOW-001 multi-input flow" [ref=e222]
+                - cell [ref=e223]:
+                  - button [ref=e225]:
+                    - img [ref=e227]
+                  - button [ref=e231]:
+                    - img [ref=e233]
+                  - button [ref=e238]:
+                    - img [ref=e240]
+              - row "MCP-E2E-Validate-1" [ref=e243] [cursor=pointer]:
+                - cell "MCP-E2E-Validate-1" [ref=e244]
+                - cell [ref=e245]
+                - cell [ref=e246]
+                - cell [ref=e247]:
+                  - button [ref=e249]:
+                    - img [ref=e251]
+                  - button [ref=e255]:
+                    - img [ref=e257]
+                  - button [ref=e262]:
+                    - img [ref=e264]
+              - row "MCP E2E Template 1" [ref=e267] [cursor=pointer]:
+                - cell "MCP E2E Template 1" [ref=e268]
+                - cell [ref=e269]
+                - cell [ref=e270]
+                - cell [ref=e271]:
+                  - button [ref=e273]:
+                    - img [ref=e275]
+                  - button [ref=e279]:
+                    - img [ref=e281]
+                  - button [ref=e286]:
+                    - img [ref=e288]
+              - row "E2E Smoke Template" [ref=e291] [cursor=pointer]:
+                - cell "E2E Smoke Template" [ref=e292]
+                - cell [ref=e293]
+                - cell [ref=e294]
+                - cell [ref=e295]:
+                  - button [ref=e297]:
+                    - img [ref=e299]
+                  - button [ref=e303]:
+                    - img [ref=e305]
+                  - button [ref=e310]:
+                    - img [ref=e312]
+              - row "Test Template Arsalan Test" [ref=e315] [cursor=pointer]:
+                - cell "Test Template" [ref=e316]
+                - cell [ref=e317]
+                - cell "Arsalan Test" [ref=e318]
+                - cell [ref=e319]:
+                  - button [ref=e321]:
+                    - img [ref=e323]
+                  - button [ref=e327]:
+                    - img [ref=e329]
+                  - button [ref=e334]:
+                    - img [ref=e336]
+              - row "ash 26/04" [ref=e339] [cursor=pointer]:
+                - cell "ash 26/04" [ref=e340]
+                - cell [ref=e341]
+                - cell [ref=e342]
+                - cell [ref=e343]:
+                  - button [ref=e345]:
+                    - img [ref=e347]
+                  - button [ref=e351]:
+                    - img [ref=e353]
+                  - button [ref=e358]:
+                    - img [ref=e360]
+              - row "AUTO-TEMPLATE-1777060944667" [ref=e363] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777060944667" [ref=e364]
+                - cell [ref=e365]
+                - cell [ref=e366]
+                - cell [ref=e367]:
+                  - button [ref=e369]:
+                    - img [ref=e371]
+                  - button [ref=e375]:
+                    - img [ref=e377]
+                  - button [ref=e382]:
+                    - img [ref=e384]
+              - row "What is your favorite color?" [ref=e387] [cursor=pointer]:
+                - cell "What is your favorite color?" [ref=e388]
+                - cell [ref=e389]
+                - cell [ref=e390]
+                - cell [ref=e391]:
+                  - button [ref=e393]:
+                    - img [ref=e395]
+                  - button [ref=e399]:
+                    - img [ref=e401]
+                  - button [ref=e406]:
+                    - img [ref=e408]
+              - row "AUTO-TEMPLATE-1777060054332" [ref=e411] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777060054332" [ref=e412]
+                - cell [ref=e413]
+                - cell [ref=e414]
+                - cell [ref=e415]:
+                  - button [ref=e417]:
+                    - img [ref=e419]
+                  - button [ref=e423]:
+                    - img [ref=e425]
+                  - button [ref=e430]:
+                    - img [ref=e432]
+              - row "What is your favorite color?" [ref=e435] [cursor=pointer]:
+                - cell "What is your favorite color?" [ref=e436]
+                - cell [ref=e437]
+                - cell [ref=e438]
+                - cell [ref=e439]:
+                  - button [ref=e441]:
+                    - img [ref=e443]
+                  - button [ref=e447]:
+                    - img [ref=e449]
+                  - button [ref=e454]:
+                    - img [ref=e456]
+              - row "What is your favorite color?" [ref=e459] [cursor=pointer]:
+                - cell "What is your favorite color?" [ref=e460]
+                - cell [ref=e461]
+                - cell [ref=e462]
+                - cell [ref=e463]:
+                  - button [ref=e465]:
+                    - img [ref=e467]
+                  - button [ref=e471]:
+                    - img [ref=e473]
+                  - button [ref=e478]:
+                    - img [ref=e480]
+              - row "What is your favorite color?" [ref=e483] [cursor=pointer]:
+                - cell "What is your favorite color?" [ref=e484]
+                - cell [ref=e485]
+                - cell [ref=e486]
+                - cell [ref=e487]:
+                  - button [ref=e489]:
+                    - img [ref=e491]
+                  - button [ref=e495]:
+                    - img [ref=e497]
+                  - button [ref=e502]:
+                    - img [ref=e504]
+              - row "AUTO-TEMPLATE-1777059396593" [ref=e507] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777059396593" [ref=e508]
+                - cell [ref=e509]
+                - cell [ref=e510]
+                - cell [ref=e511]:
+                  - button [ref=e513]:
+                    - img [ref=e515]
+                  - button [ref=e519]:
+                    - img [ref=e521]
+                  - button [ref=e526]:
+                    - img [ref=e528]
+              - row "AUTO-TEMPLATE-1777059245287" [ref=e531] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777059245287" [ref=e532]
+                - cell [ref=e533]
+                - cell [ref=e534]
+                - cell [ref=e535]:
+                  - button [ref=e537]:
+                    - img [ref=e539]
+                  - button [ref=e543]:
+                    - img [ref=e545]
+                  - button [ref=e550]:
+                    - img [ref=e552]
+              - row "AUTO-TEMPLATE-1777059161707" [ref=e555] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777059161707" [ref=e556]
+                - cell [ref=e557]
+                - cell [ref=e558]
+                - cell [ref=e559]:
+                  - button [ref=e561]:
+                    - img [ref=e563]
+                  - button [ref=e567]:
+                    - img [ref=e569]
+                  - button [ref=e574]:
+                    - img [ref=e576]
+              - row "What is your preferred programming language? JavaScript" [ref=e579] [cursor=pointer]:
+                - cell "What is your preferred programming language?" [ref=e580]
+                - cell [ref=e581]
+                - cell "JavaScript" [ref=e582]
+                - cell [ref=e583]:
+                  - button [ref=e585]:
+                    - img [ref=e587]
+                  - button [ref=e591]:
+                    - img [ref=e593]
+                  - button [ref=e598]:
+                    - img [ref=e600]
+              - row "What is your preferred programming language? JavaScript" [ref=e603] [cursor=pointer]:
+                - cell "What is your preferred programming language?" [ref=e604]
+                - cell [ref=e605]
+                - cell "JavaScript" [ref=e606]
+                - cell [ref=e607]:
+                  - button [ref=e609]:
+                    - img [ref=e611]
+                  - button [ref=e615]:
+                    - img [ref=e617]
+                  - button [ref=e622]:
+                    - img [ref=e624]
+              - row "AUTO-TEMPLATE-1777058082379" [ref=e627] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777058082379" [ref=e628]
+                - cell [ref=e629]
+                - cell [ref=e630]
+                - cell [ref=e631]:
+                  - button [ref=e633]:
+                    - img [ref=e635]
+                  - button [ref=e639]:
+                    - img [ref=e641]
+                  - button [ref=e646]:
+                    - img [ref=e648]
+              - row "AUTO-TEMPLATE-1777058054328" [ref=e651] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777058054328" [ref=e652]
+                - cell [ref=e653]
+                - cell [ref=e654]
+                - cell [ref=e655]:
+                  - button [ref=e657]:
+                    - img [ref=e659]
+                  - button [ref=e663]:
+                    - img [ref=e665]
+                  - button [ref=e670]:
+                    - img [ref=e672]
+              - row "AUTO-TEMPLATE-1777045140880" [ref=e675] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777045140880" [ref=e676]
+                - cell [ref=e677]
+                - cell [ref=e678]
+                - cell [ref=e679]:
+                  - button [ref=e681]:
+                    - img [ref=e683]
+                  - button [ref=e687]:
+                    - img [ref=e689]
+                  - button [ref=e694]:
+                    - img [ref=e696]
+              - row "AUTO-TEMPLATE-1777045081070" [ref=e699] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777045081070" [ref=e700]
+                - cell [ref=e701]
+                - cell [ref=e702]
+                - cell [ref=e703]:
+                  - button [ref=e705]:
+                    - img [ref=e707]
+                  - button [ref=e711]:
+                    - img [ref=e713]
+                  - button [ref=e718]:
+                    - img [ref=e720]
+              - row "AUTO-TEMPLATE-1777044168255" [ref=e723] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777044168255" [ref=e724]
+                - cell [ref=e725]
+                - cell [ref=e726]
+                - cell [ref=e727]:
+                  - button [ref=e729]:
+                    - img [ref=e731]
+                  - button [ref=e735]:
+                    - img [ref=e737]
+                  - button [ref=e742]:
+                    - img [ref=e744]
+              - row "AUTO-TEMPLATE-1777043706582" [ref=e747] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777043706582" [ref=e748]
+                - cell [ref=e749]
+                - cell [ref=e750]
+                - cell [ref=e751]:
+                  - button [ref=e753]:
+                    - img [ref=e755]
+                  - button [ref=e759]:
+                    - img [ref=e761]
+                  - button [ref=e766]:
+                    - img [ref=e768]
+              - row "AUTO-TEMPLATE-1777041988275" [ref=e771] [cursor=pointer]:
+                - cell "AUTO-TEMPLATE-1777041988275" [ref=e772]
+                - cell [ref=e773]
+                - cell [ref=e774]
+                - cell [ref=e775]:
+                  - button [ref=e777]:
+                    - img [ref=e779]
+                  - button [ref=e783]:
+                    - img [ref=e785]
+                  - button [ref=e790]:
+                    - img [ref=e792]
+          - toolbar [ref=e796]:
+            - generic [ref=e797]:
+              - generic [ref=e799]: "Rows per page:"
+              - generic [ref=e803] [cursor=pointer]:
+                - generic [ref=e804]: "25"
+                - img [ref=e806]
+            - generic [ref=e810]: 1-25 of 97
+            - generic [ref=e811]:
+              - button "First page" [disabled]:
+                - generic:
+                  - img
+              - button "Previous page" [disabled]:
+                - generic:
+                  - img
+              - button "Next page" [ref=e812] [cursor=pointer]:
+                - img [ref=e814]
+              - button "Last page" [ref=e817] [cursor=pointer]:
+                - img [ref=e819]
+      - complementary [ref=e822]:
+        - generic [ref=e823]:
+          - generic [ref=e824]:
+            - heading "Help" [level=6] [ref=e825]:
+              - img [ref=e826]
+              - text: Help
+            - button "Close Help" [ref=e829] [cursor=pointer]:
+              - img [ref=e831]
+          - progressbar [ref=e836]:
+            - img [ref=e837]

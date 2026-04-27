@@ -1,0 +1,4 @@
+[    2863ms] [INFO] [2026-04-26T20:47:41.276Z] Information: Normalizing '_blazor' to 'https://uat.checkster.app/_blazor'. @ https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:0
+[    3252ms] [INFO] [2026-04-26T20:47:41.665Z] Information: WebSocket connected to wss://uat.checkster.app/_blazor?id=79-y3OmWv6VXVtYyPESa-Q. @ https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:0
+[  172933ms] [INFO] [2026-04-26T20:50:31.346Z] Information: Normalizing '_blazor' to 'https://uat.checkster.app/_blazor'. @ https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:0
+[  173318ms] [INFO] [2026-04-26T20:50:31.732Z] Information: WebSocket connected to wss://uat.checkster.app/_blazor?id=52YiLmi8vvIYuygEgGiAPA. @ https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:0

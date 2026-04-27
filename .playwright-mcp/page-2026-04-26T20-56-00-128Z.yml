@@ -1,0 +1,141 @@
+- main [ref=e8]:
+  - generic [ref=e9]:
+    - toolbar [ref=e11]:
+      - button [ref=e12] [cursor=pointer]:
+        - img [ref=e14]
+      - link "Logo" [ref=e17] [cursor=pointer]:
+        - /url: /
+        - img "Logo" [ref=e18]
+      - button [ref=e20] [cursor=pointer]:
+        - img [ref=e22]:
+          - img [ref=e23]
+    - complementary [ref=e24]:
+      - navigation [ref=e26]:
+        - navigation [ref=e28]:
+          - navigation [ref=e29]:
+            - link "Home" [ref=e31] [cursor=pointer]:
+              - /url: /dashboard/home
+              - img [ref=e32]
+              - generic [ref=e35]: Home
+            - link "Checklists" [ref=e37] [cursor=pointer]:
+              - /url: /checklists
+              - img [ref=e38]
+              - generic [ref=e41]: Checklists
+            - navigation "Manage" [ref=e42]:
+              - button "Toggle Manage" [expanded] [ref=e43] [cursor=pointer]:
+                - img [ref=e44]
+                - generic [ref=e47]: Manage
+                - img [ref=e48]
+              - navigation [ref=e54]:
+                - link "Templates" [ref=e56] [cursor=pointer]:
+                  - /url: /templates
+                  - img [ref=e57]
+                  - generic [ref=e60]: Templates
+                - link "Schedules" [ref=e62] [cursor=pointer]:
+                  - /url: /schedules
+                  - img [ref=e63]
+                  - generic [ref=e68]: Schedules
+                - link "Groups" [ref=e70] [cursor=pointer]:
+                  - /url: /TemplateGroups
+                  - img [ref=e71]
+                  - generic [ref=e74]: Groups
+                - link "Reports" [ref=e76] [cursor=pointer]:
+                  - /url: /Report
+                  - img [ref=e77]
+                  - generic [ref=e80]: Reports
+            - navigation "Settings" [ref=e81]:
+              - button "Toggle Settings" [expanded] [ref=e82] [cursor=pointer]:
+                - img [ref=e83]
+                - generic [ref=e87]: Settings
+                - img [ref=e88]
+              - navigation [ref=e94]:
+                - link "Organisation" [ref=e96] [cursor=pointer]:
+                  - /url: /settings/org
+                  - img [ref=e97]
+                  - generic [ref=e100]: Organisation
+                - link "User Admin" [ref=e102] [cursor=pointer]:
+                  - /url: /users
+                  - img [ref=e103]
+                  - generic [ref=e111]: User Admin
+                - link "Locations" [ref=e113] [cursor=pointer]:
+                  - /url: /locations
+                  - img [ref=e114]
+                  - generic [ref=e117]: Locations
+                - link "Dashboards" [ref=e119] [cursor=pointer]:
+                  - /url: /dashboards
+                  - img [ref=e120]
+                  - generic [ref=e123]: Dashboards
+                - link "Email Templates" [ref=e125] [cursor=pointer]:
+                  - /url: /emails
+                  - img [ref=e126]
+                  - generic [ref=e129]: Email Templates
+                - link "Theme" [ref=e131] [cursor=pointer]:
+                  - /url: /theme
+                  - img [ref=e132]
+                  - generic [ref=e137]: Theme
+            - link "Help" [ref=e139] [cursor=pointer]:
+              - /url: /help
+              - img [ref=e140]
+              - generic [ref=e143]: Help
+    - generic [ref=e145]:
+      - generic [ref=e1330]:
+        - group [ref=e1331]:
+          - button [ref=e1332] [cursor=pointer]:
+            - img [ref=e1334]
+          - heading "Demo Checklist" [level=3] [ref=e1337]
+          - generic [ref=e1340]: MCP E2E Template 1
+          - generic [ref=e1343]: Version 1
+        - generic [ref=e1345]:
+          - group [ref=e1346]:
+            - paragraph [ref=e1347]:
+              - generic [ref=e1349]: "1."
+              - text: Did the technician confirm safety briefing? *
+          - radiogroup [ref=e1353]:
+            - generic [ref=e1356] [cursor=pointer]:
+              - generic [ref=e1357]:
+                - radio "Yes" [ref=e1358]
+                - img [ref=e1359]
+              - generic [ref=e1362]: "Yes"
+            - generic [ref=e1365] [cursor=pointer]:
+              - generic [ref=e1366]:
+                - radio "No" [ref=e1367]
+                - img [ref=e1368]
+              - generic [ref=e1371]: "No"
+      - complementary [ref=e830]:
+        - generic [ref=e831]:
+          - generic [ref=e832]:
+            - heading "Help" [level=6] [ref=e833]:
+              - img [ref=e834]
+              - text: Help
+            - button "Close Help" [ref=e837] [cursor=pointer]:
+              - img [ref=e839]
+          - generic [ref=e842]:
+            - paragraph [ref=e843]: "Select a topic:"
+            - generic [ref=e844]:
+              - paragraph [ref=e847] [cursor=pointer]:
+                - generic [ref=e848]:
+                  - paragraph [ref=e849]: Pricing & Plans
+                  - paragraph [ref=e850]: Sagittis congue augue egestas undo volutpat magna dapibus suscipit egestas magna ipsum undo vitae purus congue efficitur et ipsum primis in cubilia laoreet augue egestas luctus donec ipsum curabitur
+              - separator [ref=e851]
+              - paragraph [ref=e854] [cursor=pointer]:
+                - generic [ref=e855]:
+                  - paragraph [ref=e856]: Template Overview
+                  - paragraph [ref=e857]: Find out your purchasing stuff
+              - separator [ref=e858]
+              - paragraph [ref=e861] [cursor=pointer]:
+                - generic [ref=e862]:
+                  - paragraph [ref=e863]: Admin Checklist
+                  - paragraph [ref=e864]: How to administer checklists
+              - separator [ref=e865]
+              - paragraph [ref=e868] [cursor=pointer]:
+                - generic [ref=e869]:
+                  - paragraph [ref=e870]: Admin Checklist html
+                  - paragraph [ref=e871]: How to administer templates
+              - separator [ref=e872]
+              - paragraph [ref=e875] [cursor=pointer]:
+                - generic [ref=e876]:
+                  - paragraph [ref=e877]: Admin checklist embed
+                  - paragraph [ref=e878]: Test embed rendering
+              - separator [ref=e879]
+      - button "Help" [ref=e880] [cursor=pointer]:
+        - img [ref=e882]

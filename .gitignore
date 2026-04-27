@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment files (never commit credentials)
+.env
+
+# Build output
+dist/
+
+# Playwright test results
+test-results/
+playwright-report/
+
+# Allure results and reports
+allure-results/
+allure-report/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+*.suo
+*.user

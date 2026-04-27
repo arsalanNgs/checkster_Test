@@ -1,0 +1,186 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - toolbar [ref=e6]:
+      - button [ref=e7] [cursor=pointer]:
+        - img [ref=e9]
+      - link "Logo" [ref=e12] [cursor=pointer]:
+        - /url: /
+        - img "Logo" [ref=e192]
+      - button [ref=e14] [cursor=pointer]:
+        - img [ref=e16]:
+          - img [ref=e17]
+    - complementary [ref=e18]:
+      - navigation [ref=e20]:
+        - navigation [ref=e22]:
+          - navigation [ref=e23]:
+            - link "Home" [ref=e25] [cursor=pointer]:
+              - /url: /dashboard/home
+              - img [ref=e26]
+              - generic [ref=e29]: Home
+            - link "Checklists" [ref=e31] [cursor=pointer]:
+              - /url: /checklists
+              - img [ref=e32]
+              - generic [ref=e35]: Checklists
+            - navigation "Manage" [ref=e36]:
+              - button "Toggle Manage" [expanded] [ref=e37] [cursor=pointer]:
+                - img [ref=e38]
+                - generic [ref=e41]: Manage
+                - img [ref=e42]
+              - navigation [ref=e48]:
+                - link "Templates" [ref=e50] [cursor=pointer]:
+                  - /url: /templates
+                  - img [ref=e51]
+                  - generic [ref=e54]: Templates
+                - link "Schedules" [ref=e56] [cursor=pointer]:
+                  - /url: /schedules
+                  - img [ref=e57]
+                  - generic [ref=e62]: Schedules
+                - link "Groups" [ref=e64] [cursor=pointer]:
+                  - /url: /TemplateGroups
+                  - img [ref=e65]
+                  - generic [ref=e68]: Groups
+                - link "Reports" [ref=e70] [cursor=pointer]:
+                  - /url: /Report
+                  - img [ref=e71]
+                  - generic [ref=e74]: Reports
+            - navigation "Settings" [ref=e75]:
+              - button "Toggle Settings" [expanded] [ref=e76] [cursor=pointer]:
+                - img [ref=e77]
+                - generic [ref=e81]: Settings
+                - img [ref=e82]
+              - navigation [ref=e88]:
+                - link "Organisation" [ref=e90] [cursor=pointer]:
+                  - /url: /settings/org
+                  - img [ref=e91]
+                  - generic [ref=e94]: Organisation
+                - link "User Admin" [ref=e96] [cursor=pointer]:
+                  - /url: /users
+                  - img [ref=e97]
+                  - generic [ref=e105]: User Admin
+                - link "Locations" [ref=e107] [cursor=pointer]:
+                  - /url: /locations
+                  - img [ref=e108]
+                  - generic [ref=e111]: Locations
+                - link "Dashboards" [ref=e113] [cursor=pointer]:
+                  - /url: /dashboards
+                  - img [ref=e114]
+                  - generic [ref=e117]: Dashboards
+                - link "Email Templates" [ref=e119] [cursor=pointer]:
+                  - /url: /emails
+                  - img [ref=e120]
+                  - generic [ref=e123]: Email Templates
+                - link "Theme" [ref=e194] [cursor=pointer]:
+                  - /url: /theme
+                  - img [ref=e195]
+                  - generic [ref=e200]: Theme
+            - link "Help" [ref=e125] [cursor=pointer]:
+              - /url: /help
+              - img [ref=e126]
+              - generic [ref=e129]: Help
+    - generic [ref=e131]:
+      - generic [ref=e1165]: Show Active
+      - generic [ref=e482]:
+        - generic [ref=e483]:
+          - heading "Administer Templates" [level=6] [ref=e485]
+          - generic [ref=e487]:
+            - button [active] [ref=e489] [cursor=pointer]:
+              - img [ref=e491]
+            - link [ref=e495] [cursor=pointer]:
+              - /url: /templates/library
+              - img [ref=e497]
+            - button [ref=e501] [cursor=pointer]:
+              - img [ref=e503]
+        - generic [ref=e507]:
+          - toolbar [ref=e508]:
+            - generic [ref=e511]:
+              - img [ref=e513]
+              - textbox "Search" [ref=e516]
+          - table [ref=e518]:
+            - rowgroup [ref=e519]:
+              - row "Type Group Description Actions" [ref=e520]:
+                - columnheader "Type" [ref=e521]:
+                  - generic [ref=e522] [cursor=pointer]:
+                    - text: Type
+                    - img [ref=e523]
+                - columnheader "Group" [ref=e526]:
+                  - generic [ref=e527] [cursor=pointer]:
+                    - text: Group
+                    - img [ref=e528]
+                - columnheader "Description" [ref=e531]:
+                  - generic [ref=e532] [cursor=pointer]:
+                    - text: Description
+                    - img [ref=e533]
+                - columnheader "Actions" [ref=e536]
+            - rowgroup [ref=e537]:
+              - row "Test Prebuilt" [ref=e1168] [cursor=pointer]:
+                - cell "Test Prebuilt" [ref=e1169]
+                - cell [ref=e1170]
+                - cell [ref=e1171]
+                - cell [ref=e1172]:
+                  - button [ref=e1174]:
+                    - img [ref=e1176]
+              - row "Disabled Template" [ref=e1179] [cursor=pointer]:
+                - cell "Disabled Template" [ref=e1180]
+                - cell [ref=e1181]
+                - cell [ref=e1182]
+                - cell [ref=e1183]:
+                  - button [ref=e1185]:
+                    - img [ref=e1187]
+          - toolbar [ref=e1139]:
+            - generic [ref=e1140]:
+              - generic [ref=e1142]: "Rows per page:"
+              - generic [ref=e1146] [cursor=pointer]:
+                - generic [ref=e1147]: "25"
+                - img [ref=e1149]
+            - generic [ref=e1153]: 1-2 of 2
+            - generic [ref=e1154]:
+              - button "First page" [disabled]:
+                - generic:
+                  - img
+              - button "Previous page" [disabled]:
+                - generic:
+                  - img
+              - button "Next page" [disabled]:
+                - generic:
+                  - img
+              - button "Last page" [disabled]:
+                - generic:
+                  - img
+      - complementary [ref=e137]:
+        - generic [ref=e138]:
+          - generic [ref=e139]:
+            - heading "Help" [level=6] [ref=e140]:
+              - img [ref=e141]
+              - text: Help
+            - button "Close Help" [ref=e144] [cursor=pointer]:
+              - img [ref=e146]
+          - generic [ref=e149]:
+            - paragraph [ref=e150]: "Select a topic:"
+            - generic [ref=e151]:
+              - paragraph [ref=e154] [cursor=pointer]:
+                - generic [ref=e155]:
+                  - paragraph [ref=e156]: Pricing & Plans
+                  - paragraph [ref=e157]: Sagittis congue augue egestas undo volutpat magna dapibus suscipit egestas magna ipsum undo vitae purus congue efficitur et ipsum primis in cubilia laoreet augue egestas luctus donec ipsum curabitur
+              - separator [ref=e158]
+              - paragraph [ref=e161] [cursor=pointer]:
+                - generic [ref=e162]:
+                  - paragraph [ref=e163]: Template Overview
+                  - paragraph [ref=e164]: Find out your purchasing stuff
+              - separator [ref=e165]
+              - paragraph [ref=e168] [cursor=pointer]:
+                - generic [ref=e169]:
+                  - paragraph [ref=e170]: Admin Checklist
+                  - paragraph [ref=e171]: How to administer checklists
+              - separator [ref=e172]
+              - paragraph [ref=e175] [cursor=pointer]:
+                - generic [ref=e176]:
+                  - paragraph [ref=e177]: Admin Checklist html
+                  - paragraph [ref=e178]: How to administer templates
+              - separator [ref=e179]
+              - paragraph [ref=e182] [cursor=pointer]:
+                - generic [ref=e183]:
+                  - paragraph [ref=e184]: Admin checklist embed
+                  - paragraph [ref=e185]: Test embed rendering
+              - separator [ref=e186]
+      - button "Help" [ref=e187] [cursor=pointer]:
+        - img [ref=e189]

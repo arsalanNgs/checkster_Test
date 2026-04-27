@@ -1,0 +1,24 @@
+- generic [ref=e5]:
+  - group [ref=e6]:
+    - img [ref=e7]
+  - group [ref=e8]:
+    - group [ref=e10]:
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - textbox "Email*" [ref=e14]: arsalan@nextgenerationsoftware.com.au
+          - group "Email"
+        - generic: Email*
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - textbox "Password*" [ref=e18]: Karachi021@
+          - group "Password"
+        - generic: Password*
+      - generic [ref=e21] [cursor=pointer]:
+        - generic [ref=e22]:
+          - checkbox "Remember me" [ref=e23]
+          - img [ref=e24]
+        - paragraph [ref=e27]: Remember me
+      - button "Log in" [ref=e28] [cursor=pointer]:
+        - generic [ref=e29]: Log in
+      - link "Forgot your password?" [ref=e30] [cursor=pointer]:
+        - /url: Account/ForgotPassword

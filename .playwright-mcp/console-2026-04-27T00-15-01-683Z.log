@@ -1,0 +1,13 @@
+[   13023ms] [ERROR] Not allowed to load local resource: file:///C:/Users/arsal/.gemini/antigravity/scratch/checkster-automation/test-results/manage-templates-Templates-8a2a8-es-No-follow-ups-Signature--chromium/test-failed-1.png @ http://localhost:9323/#?testId=29f42c15ac84f7a0d256-1af6cd6d37514dda5b29:0
+[   13027ms] [ERROR] Not allowed to load local resource: file:///C:/Users/arsal/.gemini/antigravity/scratch/checkster-automation/test-results/manage-templates-Templates-8a2a8-es-No-follow-ups-Signature--chromium/error-context.md @ http://localhost:9323/:64
+[   13125ms] TypeError: Failed to fetch
+    at http://localhost:9323/:65:12415
+    at http://localhost:9323/:58:49645
+    at ti (http://localhost:9323/:57:92808)
+    at ad (http://localhost:9323/:57:108052)
+    at Ke (http://localhost:9323/:57:107936)
+    at ad (http://localhost:9323/:57:108818)
+    at Ke (http://localhost:9323/:57:107936)
+    at ad (http://localhost:9323/:57:108818)
+    at Ke (http://localhost:9323/:57:107936)
+    at ad (http://localhost:9323/:57:108818)

@@ -1,0 +1,324 @@
+
+Running 12 tests using 1 worker
+
+  ok  1 [chromium] › tests\auth\login.spec.ts:24:9 › Login › Positive Scenarios › TC-LOGIN-001: Valid credentials should redirect to the dashboard (13.2s)
+Error message received: Error: Invalid login attempt.
+  ok  2 [chromium] › tests\auth\login.spec.ts:68:9 › Login › Negative Scenarios › TC-LOGIN-002: Wrong password should show an error alert (5.7s)
+  ok  3 [chromium] › tests\auth\login.spec.ts:98:9 › Login › Negative Scenarios › TC-LOGIN-003: Non-existent email should show an error alert (5.1s)
+  ok  4 [chromium] › tests\auth\login.spec.ts:124:9 › Login › Negative Scenarios › TC-LOGIN-004: Empty credentials should not proceed past login page (5.4s)
+  x   5 [firefox] › tests\auth\login.spec.ts:24:9 › Login › Positive Scenarios › TC-LOGIN-001: Valid credentials should redirect to the dashboard (15ms)
+  x   6 [firefox] › tests\auth\login.spec.ts:24:9 › Login › Positive Scenarios › TC-LOGIN-001: Valid credentials should redirect to the dashboard (retry #1) (15ms)
+  x   7 [firefox] › tests\auth\login.spec.ts:68:9 › Login › Negative Scenarios › TC-LOGIN-002: Wrong password should show an error alert (16ms)
+  x   8 [firefox] › tests\auth\login.spec.ts:68:9 › Login › Negative Scenarios › TC-LOGIN-002: Wrong password should show an error alert (retry #1) (16ms)
+  x   9 [firefox] › tests\auth\login.spec.ts:98:9 › Login › Negative Scenarios › TC-LOGIN-003: Non-existent email should show an error alert (17ms)
+  x  10 [firefox] › tests\auth\login.spec.ts:98:9 › Login › Negative Scenarios › TC-LOGIN-003: Non-existent email should show an error alert (retry #1) (17ms)
+  x  11 [firefox] › tests\auth\login.spec.ts:124:9 › Login › Negative Scenarios › TC-LOGIN-004: Empty credentials should not proceed past login page (18ms)
+  x  12 [firefox] › tests\auth\login.spec.ts:124:9 › Login › Negative Scenarios › TC-LOGIN-004: Empty credentials should not proceed past login page (retry #1) (18ms)
+  x  13 [webkit] › tests\auth\login.spec.ts:24:9 › Login › Positive Scenarios › TC-LOGIN-001: Valid credentials should redirect to the dashboard (18ms)
+  x  14 [webkit] › tests\auth\login.spec.ts:24:9 › Login › Positive Scenarios › TC-LOGIN-001: Valid credentials should redirect to the dashboard (retry #1) (16ms)
+  x  15 [webkit] › tests\auth\login.spec.ts:68:9 › Login › Negative Scenarios › TC-LOGIN-002: Wrong password should show an error alert (17ms)
+  x  16 [webkit] › tests\auth\login.spec.ts:68:9 › Login › Negative Scenarios › TC-LOGIN-002: Wrong password should show an error alert (retry #1) (18ms)
+  x  17 [webkit] › tests\auth\login.spec.ts:98:9 › Login › Negative Scenarios › TC-LOGIN-003: Non-existent email should show an error alert (17ms)
+  x  18 [webkit] › tests\auth\login.spec.ts:98:9 › Login › Negative Scenarios › TC-LOGIN-003: Non-existent email should show an error alert (retry #1) (17ms)
+  x  19 [webkit] › tests\auth\login.spec.ts:124:9 › Login › Negative Scenarios › TC-LOGIN-004: Empty credentials should not proceed past login page (17ms)
+  x  20 [webkit] › tests\auth\login.spec.ts:124:9 › Login › Negative Scenarios › TC-LOGIN-004: Empty credentials should not proceed past login page (retry #1) (16ms)
+
+
+  1) [firefox] › tests\auth\login.spec.ts:24:9 › Login › Positive Scenarios › TC-LOGIN-001: Valid credentials should redirect to the dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\firefox-1511\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Positive--f1135-d-redirect-to-the-dashboard-firefox\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\firefox-1511\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Positive--f1135-d-redirect-to-the-dashboard-firefox-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\auth-login-Login-Positive--f1135-d-redirect-to-the-dashboard-firefox-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\auth-login-Login-Positive--f1135-d-redirect-to-the-dashboard-firefox-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [firefox] › tests\auth\login.spec.ts:68:9 › Login › Negative Scenarios › TC-LOGIN-002: Wrong password should show an error alert 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\firefox-1511\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--5e40c--should-show-an-error-alert-firefox\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\firefox-1511\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--5e40c--should-show-an-error-alert-firefox-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\auth-login-Login-Negative--5e40c--should-show-an-error-alert-firefox-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\auth-login-Login-Negative--5e40c--should-show-an-error-alert-firefox-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [firefox] › tests\auth\login.spec.ts:98:9 › Login › Negative Scenarios › TC-LOGIN-003: Non-existent email should show an error alert 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\firefox-1511\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--7c785--should-show-an-error-alert-firefox\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\firefox-1511\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--7c785--should-show-an-error-alert-firefox-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\auth-login-Login-Negative--7c785--should-show-an-error-alert-firefox-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\auth-login-Login-Negative--7c785--should-show-an-error-alert-firefox-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [firefox] › tests\auth\login.spec.ts:124:9 › Login › Negative Scenarios › TC-LOGIN-004: Empty credentials should not proceed past login page 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\firefox-1511\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--d99e3-not-proceed-past-login-page-firefox\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\firefox-1511\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--d99e3-not-proceed-past-login-page-firefox-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\auth-login-Login-Negative--d99e3-not-proceed-past-login-page-firefox-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\auth-login-Login-Negative--d99e3-not-proceed-past-login-page-firefox-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [webkit] › tests\auth\login.spec.ts:24:9 › Login › Positive Scenarios › TC-LOGIN-001: Valid credentials should redirect to the dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\webkit-2272\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Positive--f1135-d-redirect-to-the-dashboard-webkit\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\webkit-2272\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Positive--f1135-d-redirect-to-the-dashboard-webkit-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\auth-login-Login-Positive--f1135-d-redirect-to-the-dashboard-webkit-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\auth-login-Login-Positive--f1135-d-redirect-to-the-dashboard-webkit-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [webkit] › tests\auth\login.spec.ts:68:9 › Login › Negative Scenarios › TC-LOGIN-002: Wrong password should show an error alert 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\webkit-2272\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--5e40c--should-show-an-error-alert-webkit\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\webkit-2272\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--5e40c--should-show-an-error-alert-webkit-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\auth-login-Login-Negative--5e40c--should-show-an-error-alert-webkit-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\auth-login-Login-Negative--5e40c--should-show-an-error-alert-webkit-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [webkit] › tests\auth\login.spec.ts:98:9 › Login › Negative Scenarios › TC-LOGIN-003: Non-existent email should show an error alert 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\webkit-2272\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--7c785--should-show-an-error-alert-webkit\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\webkit-2272\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--7c785--should-show-an-error-alert-webkit-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\auth-login-Login-Negative--7c785--should-show-an-error-alert-webkit-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\auth-login-Login-Negative--7c785--should-show-an-error-alert-webkit-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [webkit] › tests\auth\login.spec.ts:124:9 › Login › Negative Scenarios › TC-LOGIN-004: Empty credentials should not proceed past login page 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\webkit-2272\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--d99e3-not-proceed-past-login-page-webkit\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\arsal\AppData\Local\ms-playwright\webkit-2272\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\auth-login-Login-Negative--d99e3-not-proceed-past-login-page-webkit-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\auth-login-Login-Negative--d99e3-not-proceed-past-login-page-webkit-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\auth-login-Login-Negative--d99e3-not-proceed-past-login-page-webkit-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8 failed
+    [firefox] › tests\auth\login.spec.ts:24:9 › Login › Positive Scenarios › TC-LOGIN-001: Valid credentials should redirect to the dashboard 
+    [firefox] › tests\auth\login.spec.ts:68:9 › Login › Negative Scenarios › TC-LOGIN-002: Wrong password should show an error alert 
+    [firefox] › tests\auth\login.spec.ts:98:9 › Login › Negative Scenarios › TC-LOGIN-003: Non-existent email should show an error alert 
+    [firefox] › tests\auth\login.spec.ts:124:9 › Login › Negative Scenarios › TC-LOGIN-004: Empty credentials should not proceed past login page 
+    [webkit] › tests\auth\login.spec.ts:24:9 › Login › Positive Scenarios › TC-LOGIN-001: Valid credentials should redirect to the dashboard 
+    [webkit] › tests\auth\login.spec.ts:68:9 › Login › Negative Scenarios › TC-LOGIN-002: Wrong password should show an error alert 
+    [webkit] › tests\auth\login.spec.ts:98:9 › Login › Negative Scenarios › TC-LOGIN-003: Non-existent email should show an error alert 
+    [webkit] › tests\auth\login.spec.ts:124:9 › Login › Negative Scenarios › TC-LOGIN-004: Empty credentials should not proceed past login page 
+  4 passed (41.9s)

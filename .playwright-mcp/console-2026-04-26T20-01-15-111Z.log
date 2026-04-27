@@ -1,0 +1,1858 @@
+[    1446ms] [INFO] [2026-04-26T20:01:16.556Z] Information: Normalizing '_blazor' to 'https://uat.checkster.app/_blazor'. @ https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:0
+[    1839ms] [INFO] [2026-04-26T20:01:16.949Z] Information: WebSocket connected to wss://uat.checkster.app/_blazor?id=BvfcMmpQnFmFoBUvj5f2mw. @ https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:0
+[  717209ms] [ERROR] [2026-04-26T20:13:12.319Z] Error: There was an error applying batch 247. @ https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:0
+[  717652ms] [ERROR] [2026-04-26T20:13:12.762Z] Error: System.AggregateException: One or more errors occurred. (TypeError: Cannot read properties of null (reading 'removeChild'))
+ ---> System.InvalidOperationException: TypeError: Cannot read properties of null (reading 'removeChild')
+   at Microsoft.AspNetCore.Components.RenderTree.Renderer.InvokeRenderCompletedCallsAfterUpdateDisplayTask(Task updateDisplayTask, Int32[] updatedComponents)
+   --- End of inner exception stack trace --- @ https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:0
+[  717653ms] [INFO] [2026-04-26T20:13:12.763Z] Information: Connection disconnected. @ https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:0
+[  722340ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722356ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722373ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722389ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722405ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722422ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722439ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722456ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722472ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722491ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722506ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722524ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722540ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722558ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722572ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722589ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722605ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722622ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722639ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722656ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722673ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722689ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722739ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722822ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722855ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722873ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722889ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722906ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722923ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722939ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722956ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722972ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  722989ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723006ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723023ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723039ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723055ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723072ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723088ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723106ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723121ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723139ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723156ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723172ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723188ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723206ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723222ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723240ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723256ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723276ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723291ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723307ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723322ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723340ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723355ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723373ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723439ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723457ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723706ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723722ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723739ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723756ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723773ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723790ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723806ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723823ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723839ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723856ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723872ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723888ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723906ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723922ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723939ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723955ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723973ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  723989ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  724007ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  724023ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  724040ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  724057ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  724074ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793460ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793476ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793493ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793510ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793526ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793543ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793559ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793577ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793592ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793609ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793626ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793642ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793659ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793727ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793742ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793760ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793776ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793844ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793861ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793877ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793893ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  793911ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794360ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794378ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794393ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794410ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794426ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794444ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794459ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794477ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794493ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794509ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794527ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794544ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794562ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794578ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794595ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794609ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794627ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794644ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794661ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794677ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794694ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794711ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794728ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794745ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794761ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794778ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794794ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794810ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794827ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  794893ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795194ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795211ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795226ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795243ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795260ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795277ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795293ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795310ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795327ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795343ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795360ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795378ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795394ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795410ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795428ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795443ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795460ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795477ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795493ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795512ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795527ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795545ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795560ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795576ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795593ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795610ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795627ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795643ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795661ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795676ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795698ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795712ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795777ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795977ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  795993ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796009ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796027ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796043ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796060ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796077ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796093ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796109ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796128ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796143ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796161ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796293ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796310ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  796328ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:1333
+[  823828ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at zBlazorDiagramsInternalObject.ro (https://uat.checkster.app/_content/Z.Blazor.Diagrams/script.min.8l02e235tj.js:1:606)
+[  823910ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at v.resizeHandler (https://uat.checkster.app/_content/MudBlazor/MudBlazor.min.8dleymzaev.js:5:46296)
+[  823911ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at v.resizeHandler (https://uat.checkster.app/_content/MudBlazor/MudBlazor.min.8dleymzaev.js:5:46296)
+[  824076ms] Error: Cannot send data if the connection is not in the 'Connected' State.
+    at Mn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:87196)
+    at Cn._sendMessage (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64679)
+    at Cn._sendWithProtocol (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64769)
+    at Cn.send (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:64877)
+    at Ho.beginInvokeDotNetFromJS (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:145009)
+    at b.invokeDotNetMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:5328)
+    at I.invokeMethodAsync (https://uat.checkster.app/_framework/blazor.web.b9228eflpl.js:1:7117)
+    at proto.invokeMethodAsync (eval at evaluate (:302:30), <anonymous>:10:20)
+    at v.resizeHandler (https://uat.checkster.app/_content/MudBlazor/MudBlazor.min.8dleymzaev.js:5:46296)
