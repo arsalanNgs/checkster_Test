@@ -117,6 +117,23 @@ export class TemplatesPage extends BasePage {
     await source.waitFor({ state: 'visible', timeout: 10000 });
     await this.canvas.waitFor({ state: 'visible', timeout: 10000 });
 
+    // Blazor renders the canvas DOM before its OnAfterRenderAsync JS-interop
+    // attaches the SortableJS destination. After navigation or `addTemplate`,
+    // the canvas is visible but `Sortable.get(container)` can still be null
+    // for a few hundred ms. Poll until the instance + onAdd are wired before
+    // we synthesize the drop.
+    await this.page.waitForFunction(
+      () => {
+        const el = document.querySelector('#template-admin-diagram-canvas');
+        if (!el) return false;
+        const lib = (window as unknown as { Sortable?: { get: (e: Element) => unknown } }).Sortable;
+        const inst = lib?.get?.(el) as { options?: { onAdd?: unknown } } | null;
+        return !!inst && typeof inst.options?.onAdd === 'function';
+      },
+      null,
+      { timeout: 15000 }
+    );
+
     // The Templates editor wires the canvas as a SortableJS destination
     // (group "template-admin-widgets") on `#template-admin-diagram-canvas`,
     // with `forceFallback:true`. Its `onAdd` handler reads `evt.item.dataset.widgetType`
@@ -163,27 +180,59 @@ export class TemplatesPage extends BasePage {
       y: box.y + 80,
     };
 
-    await this.page.evaluate(
-      ({ widgetType, x, y }) => {
-        const container = document.querySelector(
-          '#template-admin-diagram-canvas'
-        ) as HTMLElement | null;
-        if (!container) throw new Error('diagram-container not found');
-        const SortableLib = (window as unknown as { Sortable?: { get: (el: Element) => unknown } }).Sortable;
-        const inst = SortableLib?.get(container) as { options: { onAdd?: (evt: unknown) => void } } | null;
-        if (!inst || typeof inst.options.onAdd !== 'function') {
-          throw new Error('SortableJS instance / onAdd not found on diagram-container');
+    // Invoking `onAdd` synchronously calls Blazor's JS interop, but the
+    // drawer-open is driven by a render cycle on the C# side. On the very
+    // first drop after `addTemplate` (the editor having just hydrated), the
+    // JS interop call occasionally returns successfully without the C#
+    // handler having actually fired — we see Sortable.get(canvas).options.
+    // onAdd present, the call dispatched, and yet the drawer never opens.
+    //
+    // Self-heal: after invoking onAdd, give the drawer a short window to
+    // appear; if it doesn't, the call was a no-op (Blazor wasn't ready),
+    // so retry up to MAX_ATTEMPTS times. Each redrop synthesises a fresh
+    // fakeItem and clientX/Y so SortableJS treats it as an independent
+    // drop event rather than a dedupe of the same source ref.
+    const dropOnce = async (): Promise<void> => {
+      await this.page.evaluate(
+        ({ widgetType, x, y }) => {
+          const container = document.querySelector(
+            '#template-admin-diagram-canvas'
+          ) as HTMLElement | null;
+          if (!container) throw new Error('diagram-container not found');
+          const SortableLib = (window as unknown as { Sortable?: { get: (el: Element) => unknown } }).Sortable;
+          const inst = SortableLib?.get(container) as { options: { onAdd?: (evt: unknown) => void } } | null;
+          if (!inst || typeof inst.options.onAdd !== 'function') {
+            throw new Error('SortableJS instance / onAdd not found on diagram-container');
+          }
+          const fakeItem = document.createElement('div');
+          fakeItem.dataset.widgetType = widgetType;
+          container.appendChild(fakeItem);
+          inst.options.onAdd({
+            item: fakeItem,
+            originalEvent: { clientX: x, clientY: y },
+          });
+        },
+        { widgetType, x: target.x, y: target.y }
+      );
+    };
+
+    const MAX_ATTEMPTS = 3;
+    for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
+      await dropOnce();
+      try {
+        await expect(this.configDrawer).toBeVisible({ timeout: 3500 });
+        return;
+      } catch {
+        if (attempt === MAX_ATTEMPTS - 1) {
+          throw new Error(
+            `dragWidget(${widgetType}): config drawer never opened after ${MAX_ATTEMPTS} drop attempts — Blazor interop may not have hydrated`
+          );
         }
-        const fakeItem = document.createElement('div');
-        fakeItem.dataset.widgetType = widgetType;
-        container.appendChild(fakeItem);
-        inst.options.onAdd({
-          item: fakeItem,
-          originalEvent: { clientX: x, clientY: y },
-        });
-      },
-      { widgetType, x: target.x, y: target.y }
-    );
+        // Brief settle so the JS-interop queue drains and any half-rendered
+        // drawer state tears down before the next attempt.
+        await this.page.waitForTimeout(300);
+      }
+    }
   }
 
   /**
@@ -255,11 +304,27 @@ export class TemplatesPage extends BasePage {
    * Fill the "Question text..." input in the currently-open config drawer.
    * Used for Yes/No, Question, and Multiline widgets — they all expose a
    * single placeholder-driven question text field at the top of the drawer.
+   *
+   * Blazor's `@bind-Value` commits on `change` (i.e. blur), not `input`. A
+   * bare `fill` followed immediately by Save races the binding: the click
+   * handler fires before the field has blurred, so the model still has the
+   * old (empty) value and the persisted question text is blank — the demo
+   * preview then renders "1. *" with no prompt. Dispatching a synthetic
+   * `change` + `blur` after fill forces Blazor to commit before Save.
+   *
+   * For widgets like `Question` this used to work incidentally because
+   * `selectResponseType` clicks a different control immediately after,
+   * which blurred the question input. `YesNoCard` has no follow-up control,
+   * which is why it surfaced the bug.
    */
   async fillQuestionText(text: string): Promise<void> {
     const field = this.configDrawer.locator('input[placeholder="Question text..."]').first();
     await field.waitFor({ state: 'visible', timeout: 5000 });
     await field.fill(text);
+    await field.evaluate((el) => {
+      el.dispatchEvent(new Event('change', { bubbles: true }));
+      (el as HTMLInputElement).blur();
+    });
   }
 
   /**
@@ -279,6 +344,27 @@ export class TemplatesPage extends BasePage {
     await this.configDrawerSaveButton.waitFor({ state: 'visible', timeout: 5000 });
     await this.configDrawerSaveButton.evaluate((el) => (el as HTMLButtonElement).click());
     await expect(this.configDrawer).toBeHidden({ timeout: 10000 });
+  }
+
+  /**
+   * Cancel the open config drawer (no save). Mirrors `saveConfigDrawer`
+   * with the same DOM-level click pattern: a real mouse click on Cancel
+   * can land while Blazor's diff-render of the drawer is still settling
+   * after a fresh drop, leaving the drawer visibly open even though the
+   * click ostensibly succeeded. `HTMLElement.click()` runs after any
+   * queued Blazor work and reliably closes the drawer. If the first
+   * click somehow no-ops, a second attempt almost always recovers; we
+   * retry once before failing the helper.
+   */
+  async cancelConfigDrawer(): Promise<void> {
+    await this.configDrawerCancelButton.waitFor({ state: 'visible', timeout: 5000 });
+    await this.configDrawerCancelButton.evaluate((el) => (el as HTMLButtonElement).click());
+    try {
+      await expect(this.configDrawer).toBeHidden({ timeout: 5000 });
+    } catch {
+      await this.configDrawerCancelButton.evaluate((el) => (el as HTMLButtonElement).click());
+      await expect(this.configDrawer).toBeHidden({ timeout: 10000 });
+    }
   }
 
   /**
@@ -355,32 +441,84 @@ export class TemplatesPage extends BasePage {
    * Open the "Select Response type" MudSelect inside the open Question
    * drawer and pick an option by its visible label. Required because the
    * Question widget's Save is gated on this dropdown having a value.
+   *
+   * Why this is so defensive:
+   *   The Question drawer holds three MudSelects (Response type, Assign-to
+   *   user, Assign-to position). Click events on a MudSelect *toggle* the
+   *   popover, so two interactions in quick succession (Blazor's diff
+   *   re-render firing while the Sortable drop's render is still settling)
+   *   can land while the popover is mid-fade and end up closing what we
+   *   meant to open. A simple click+wait races this and surfaces as
+   *   "MudSelect option list never appeared".
+   *
+   *   Strategy:
+   *     1. Scroll the wrapper into view so click coordinates are stable.
+   *     2. Click the wrapper element (not the read-only input) — clicks on
+   *        the input occasionally bubble to the parent twice in fallback
+   *        mode and immediately re-toggle.
+   *     3. Poll for the option list. If it doesn't appear, press Escape to
+   *        clear any half-open popover state, then try the keyboard
+   *        fallback (`focus + ArrowDown`), which MudSelect handles via its
+   *        own KeyDown handler — independent of the click race.
+   *     4. Final fallback: a second click after a short settle.
    */
   async selectResponseType(label: string): Promise<void> {
-    // The MudSelect's visible input is the first .mud-input-slot in the drawer.
-    const selectInput = this.configDrawer
-      .locator('.mud-select input.mud-input-slot')
-      .first();
-    await selectInput.waitFor({ state: 'visible', timeout: 5000 });
+    const wrapper = this.configDrawer.locator('.mud-select').first();
+    await wrapper.waitFor({ state: 'visible', timeout: 5000 });
+    await wrapper.scrollIntoViewIfNeeded();
 
+    const selectInput = wrapper.locator('input.mud-input-slot').first();
     const optionLocator = this.page
       .locator('.mud-list:visible .mud-list-item')
       .filter({ hasText: new RegExp(`^${label}$`, 'i') })
       .first();
 
-    // Open the MudSelect popover. The click handler lives on the .mud-select
-    // wrapper, not the read-only input — `locator.click()` auto-walks up to a
-    // clickable ancestor, which is what we want here. The popover is rendered
-    // through MudPopover and occasionally the first click races Blazor's
-    // diff-render; if the option list doesn't appear in a short window,
-    // retry once.
-    await selectInput.click();
-    try {
-      await optionLocator.waitFor({ state: 'visible', timeout: 4000 });
-    } catch {
-      await selectInput.click();
-      await optionLocator.waitFor({ state: 'visible', timeout: 6000 });
+    const tryOpen = async (open: () => Promise<void>, settleMs = 2500): Promise<boolean> => {
+      await open();
+      try {
+        await optionLocator.waitFor({ state: 'visible', timeout: settleMs });
+        return true;
+      } catch {
+        return false;
+      }
+    };
+
+    // Attempt 1 — wrapper click is the canonical interaction.
+    let opened = await tryOpen(async () => {
+      await wrapper.click();
+    });
+
+    // Attempt 2 — if a partial popover may be lingering, dismiss with
+    // Escape and try the keyboard route, which MudSelect treats as a
+    // separate code path from the click toggle.
+    if (!opened) {
+      await this.page.keyboard.press('Escape').catch(() => {});
+      opened = await tryOpen(async () => {
+        await selectInput.focus();
+        await this.page.keyboard.press('ArrowDown');
+      });
     }
+
+    // Attempt 3 — re-click the wrapper after the popover layer has had
+    // time to fully tear down.
+    if (!opened) {
+      await this.page.keyboard.press('Escape').catch(() => {});
+      await this.page
+        .locator('.mud-popover-open')
+        .first()
+        .waitFor({ state: 'hidden', timeout: 2000 })
+        .catch(() => {});
+      opened = await tryOpen(async () => {
+        await wrapper.click();
+      }, 5000);
+    }
+
+    if (!opened) {
+      throw new Error(
+        `selectResponseType: option "${label}" never became visible after 3 open attempts`
+      );
+    }
+
     await optionLocator.click();
 
     // Wait for the popover list to tear down. MudPopover teardown is async;
@@ -394,9 +532,7 @@ export class TemplatesPage extends BasePage {
 
     // Confirm the selected label is reflected in the MudSelect's display so
     // we know Blazor has committed before saveConfigDrawer runs.
-    await expect(this.configDrawer.locator('.mud-select').first())
-      .toContainText(label, { timeout: 5000 })
-      .catch(() => {});
+    await expect(wrapper).toContainText(label, { timeout: 5000 }).catch(() => {});
   }
 
   // ─── Connection wires ────────────────────────────────────────────────────────
@@ -414,22 +550,38 @@ export class TemplatesPage extends BasePage {
     const targetPort = nodes.nth(toIndex).locator('.diagram-port.left').first();
     await sourcePort.waitFor({ state: 'visible', timeout: 5000 });
     await targetPort.waitFor({ state: 'visible', timeout: 5000 });
-    // Ensure both ports are visible in the viewport — the canvas can grow tall
-    // when nodes spread and a port off-screen makes `page.mouse.move` miss the
-    // hit-test coordinate, so the link drag never registers as attached.
-    await sourcePort.scrollIntoViewIfNeeded();
-    await targetPort.scrollIntoViewIfNeeded();
-    // Snapshot edge count so we can detect a no-op drag and retry once. The
-    // connection drag is sensitive to layout shifts after the previous drop;
-    // a single retry recovers reliably.
+
     const before = await this.getEdgeCount();
-    await connectPorts(this.page, sourcePort, targetPort);
-    try {
-      await expect.poll(() => this.getEdgeCount(), { timeout: 3000 }).toBe(before + 1);
-    } catch {
+
+    // The connection drag is layout-sensitive: a port can shift mid-drag if
+    // a previous drop's render is still settling, an `expect.poll` keeps the
+    // canvas re-rendering, or the canvas grows past the viewport. A single
+    // retry recovers most of the time but not all — we observed `Expected: 4
+    // Received: 3` after four chained connections. So we retry up to MAX
+    // times: each attempt re-scrolls both ports into view, re-reads their
+    // bounding boxes (via fresh locators), and drives a fresh drag. This
+    // makes the helper robust to layout drift between connections without
+    // increasing the success-path timeout.
+    const MAX_ATTEMPTS = 4;
+    for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
       await sourcePort.scrollIntoViewIfNeeded();
       await targetPort.scrollIntoViewIfNeeded();
       await connectPorts(this.page, sourcePort, targetPort);
+      try {
+        await expect
+          .poll(() => this.getEdgeCount(), { timeout: 3000 })
+          .toBe(before + 1);
+        return;
+      } catch {
+        if (attempt === MAX_ATTEMPTS - 1) {
+          throw new Error(
+            `connectNodesByIndex(${fromIndex} → ${toIndex}): edge count never advanced from ${before} after ${MAX_ATTEMPTS} attempts`
+          );
+        }
+        // Brief settle so any in-flight Blazor re-render of the canvas
+        // finishes before the next attempt re-reads port positions.
+        await this.page.waitForTimeout(250);
+      }
     }
   }
 

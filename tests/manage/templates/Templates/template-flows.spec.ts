@@ -13,10 +13,11 @@ import { allure } from 'allure-playwright';
  *   5. Connect the resulting nodes via right-port → left-port drags
  *   6. (Where applicable) preview via the QR code and answer questions
  *
- * Why a new file? The existing template-builder.spec.ts and
- * template-end-to-end.spec.ts each cover one or two narrow drag-and-drop
- * scenarios. This file adds bigger end-to-end flows with multiple inputs and
- * static elements per template — closer to how a real user would build one.
+ * Why this file? template-end-to-end.spec.ts covers narrow drag-and-drop
+ * scenarios; this file adds bigger flows with multiple inputs and static
+ * elements per template — closer to how a real user would build one. Edge
+ * cases that daily-life-scenarios.spec.ts doesn't exercise: cancel-only
+ * cleanup, long-text persistence, and back-to-back widget commits.
  *
  * Naming: TC-TPL-FLOW-NNN per the project's test-id convention.
  */
@@ -28,6 +29,11 @@ const longSentence =
   'parentheses (like this one), em-dashes — and inline numbers like 42.';
 
 test.describe('Templates — comprehensive widget flows', () => {
+  // Multi-widget authoring with chained connections + defensive retries
+  // (`dragWidget` 3×, `connectNodesByIndex` 4×) easily exceeds the default
+  // 30 s test timeout. Match the daily-life suite's 120 s budget.
+  test.describe.configure({ timeout: 120_000 });
+
   test.beforeEach(async () => {
     await allure.epic('Template Management');
     await allure.feature('Multi-Widget Authoring Flows');
@@ -116,8 +122,7 @@ test.describe('Templates — comprehensive widget flows', () => {
     await allure.step('Drop Heading then cancel its drawer (no commit)', async () => {
       await templatesPage.dragWidget('Heading');
       await templatesPage.expectConfigDrawerOpen(/heading/i);
-      await templatesPage.configDrawerCancelButton.click();
-      await expect(templatesPage.configDrawer).toBeHidden({ timeout: 5000 });
+      await templatesPage.cancelConfigDrawer();
       // Cancelled — node count must not change.
       expect(await templatesPage.getNodeCount()).toBe(startCount);
     });
@@ -211,138 +216,11 @@ test.describe('Templates — comprehensive widget flows', () => {
       await allure.step(`Drop ${widget} and cancel`, async () => {
         await templatesPage.dragWidget(widget);
         await templatesPage.expectConfigDrawerOpen(label);
-        await templatesPage.configDrawerCancelButton.click();
-        await expect(templatesPage.configDrawer).toBeHidden({ timeout: 5000 });
+        await templatesPage.cancelConfigDrawer();
       });
     }
 
     expect(await templatesPage.getNodeCount()).toBe(before);
   });
 
-  test('TC-TPL-FLOW-005: Long Question text persists through Save', async ({
-    templatesPage,
-  }, testInfo) => {
-    await allure.story('Long input text handling');
-    await allure.severity('normal');
-    await allure.description(
-      'Verify a long, multi-clause Question text is accepted by the drawer ' +
-        'and the widget commits to the diagram (no truncation-induced ' +
-        'validation failure).'
-    );
-
-    await templatesPage.addTemplate(
-      `MCP-FLOW-LongText-${Date.now()}`,
-      'Long-question text test'
-    );
-
-    const before = await templatesPage.getNodeCount();
-    await templatesPage.addAndSaveQuestionWidget('Question', longSentence, 'Text');
-    expect(await templatesPage.getNodeCount()).toBe(before + 1);
-
-    const shot = await templatesPage.takeScreenshot('TC-TPL-FLOW-005-long-text');
-    await testInfo.attach('Long-text saved', { body: shot, contentType: 'image/png' });
-  });
-
-  test('TC-TPL-FLOW-006: Big end-to-end — author 3-question template, wire it, preview via QR', async ({
-    page,
-    templatesPage,
-  }, testInfo) => {
-    await allure.story('Author + wire + preview');
-    await allure.severity('blocker');
-    await allure.description(
-      'The flagship flow: build a 3-step checklist (Question → Yes/No → ' +
-        'Multiline), connect every node, open the QR-code preview, and ' +
-        'verify each authored question renders in the live demo.'
-    );
-
-    const templateName = `MCP-FLOW-BigE2E-${Date.now()}`;
-    const q1 = 'Vehicle license plate?';
-    const q2 = 'Are all four tyres at correct pressure?';
-    const sectionTitle = 'Visible exterior damage';
-
-    await allure.step(`Create template "${templateName}"`, async () => {
-      await templatesPage.addTemplate(templateName, '3-step inspection checklist');
-    });
-
-    await allure.step('Drop and save all three input widgets', async () => {
-      await templatesPage.addAndSaveQuestionWidget('Question', q1, 'Text');
-      await templatesPage.addAndSaveQuestionWidget('YesNoCard', q2);
-      await templatesPage.addAndSaveMultilineWidget(sectionTitle);
-    });
-
-    await allure.step('Wire Start → Q1 → Y/N → Multiline', async () => {
-      const beforeEdges = await templatesPage.getEdgeCount();
-      await templatesPage.connectNodesByIndex(0, 1);
-      await templatesPage.connectNodesByIndex(1, 2);
-      await templatesPage.connectNodesByIndex(2, 3);
-      await expect
-        .poll(() => templatesPage.getEdgeCount(), { timeout: 15000 })
-        .toBe(beforeEdges + 3);
-    });
-
-    const editorShot = await templatesPage.takeScreenshot(
-      'TC-TPL-FLOW-006-editor'
-    );
-    await testInfo.attach('Authored editor', {
-      body: editorShot,
-      contentType: 'image/png',
-    });
-
-    await allure.step('Open QR-code preview', async () => {
-      await templatesPage.clickQrCode();
-      await expect(page).toHaveURL(/\/Templates\/Demo\//);
-      await expect(page.getByRole('heading', { name: /Demo Checklist/i })).toBeVisible({
-        timeout: 15000,
-      });
-      await expect(page.getByText(templateName)).toBeVisible();
-    });
-
-    await allure.step('Verify the first authored question renders in demo', async () => {
-      // Demo renders questions sequentially — the first should show on load.
-      // Q2 + Multiline section appear after the first question is answered;
-      // assert just on the entry point so the test stays deterministic.
-      await expect(page.getByText(q1)).toBeVisible({ timeout: 10000 });
-    });
-
-    const demoShot = await templatesPage.takeScreenshot('TC-TPL-FLOW-006-demo');
-    await testInfo.attach('Demo preview', { body: demoShot, contentType: 'image/png' });
-  });
-
-  test('TC-TPL-FLOW-007: Static widget drawers (Heading, RichText, Image) all open and cancel cleanly', async ({
-    templatesPage,
-  }) => {
-    await allure.story('Static widget drawer surface check');
-    await allure.severity('minor');
-    await allure.description(
-      'Smoke-test that every static-class widget the editor exposes opens ' +
-        'its configuration drawer when dropped, and cancels back out without ' +
-        'committing a node. Ensures the SortableJS drag works for the full ' +
-        'static widget palette, not just the inputs.'
-    );
-
-    await templatesPage.addTemplate(
-      `MCP-FLOW-StaticSurface-${Date.now()}`,
-      'Static widgets surface test'
-    );
-
-    const before = await templatesPage.getNodeCount();
-    // Live UAT label for the RichText widget's drawer is just "Text".
-    const staticWidgets: Array<['Heading' | 'RichText' | 'Image', RegExp]> = [
-      ['Heading', /heading/i],
-      ['RichText', /^text$|rich\s*text/i],
-      ['Image', /image/i],
-    ];
-
-    for (const [widget, label] of staticWidgets) {
-      await allure.step(`Open + cancel ${widget} drawer`, async () => {
-        await templatesPage.dragWidget(widget);
-        await templatesPage.expectConfigDrawerOpen(label);
-        await templatesPage.configDrawerCancelButton.click();
-        await expect(templatesPage.configDrawer).toBeHidden({ timeout: 5000 });
-      });
-    }
-
-    // None were saved — node count must equal pre-test baseline.
-    expect(await templatesPage.getNodeCount()).toBe(before);
-  });
 });

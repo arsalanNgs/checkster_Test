@@ -25,6 +25,12 @@ import { allure } from 'allure-playwright';
  */
 
 test.describe('Templates — end-to-end author and preview flow', () => {
+  // E2E flows author + connect + open the demo in a single test. With the
+  // suite's defensive retries (dragWidget self-heal up to 3×, connect retry
+  // up to 4×, demo waitForReady up to 20s), the default 30s test timeout
+  // is too tight — match the daily-life suite's 120s budget.
+  test.describe.configure({ timeout: 120_000 });
+
   test.beforeEach(async () => {
     await allure.epic('Template Management');
     await allure.feature('End-to-end Authoring');
@@ -33,6 +39,7 @@ test.describe('Templates — end-to-end author and preview flow', () => {
   test('TC-TPL-E2E-001: Create template, drop Yes/No, connect to Start, run via QR', async ({
     page,
     templatesPage,
+    demoPage,
   }, testInfo) => {
     await allure.story('Author + run a single-question template');
     await allure.severity('critical');
@@ -83,18 +90,16 @@ test.describe('Templates — end-to-end author and preview flow', () => {
 
     await allure.step('Open QR-code preview and verify question renders', async () => {
       await templatesPage.clickQrCode();
-      await expect(page).toHaveURL(/\/Templates\/Demo\//);
-      await expect(page.getByRole('heading', { name: /Demo Checklist/i })).toBeVisible({
-        timeout: 15000,
-      });
-      await expect(page.getByText(templateName)).toBeVisible();
-      await expect(page.getByText(questionText)).toBeVisible();
+      // Route through DemoPage so we get the hardened hydration wait
+      // (URL → Demo Checklist heading → first question card → networkidle).
+      // Raw `getByRole('heading', …)` checks can race Blazor's component
+      // mount even after the URL has flipped.
+      await demoPage.waitForReady(templateName);
+      await demoPage.expectQuestionVisible(questionText);
     });
 
     await allure.step('Answer "Yes" and confirm selection', async () => {
-      const yesRadio = page.getByRole('radio', { name: /^yes$/i });
-      await yesRadio.click();
-      await expect(yesRadio).toBeChecked();
+      await demoPage.answerYesNo(questionText, 'Yes');
     });
 
     const demoShot = await templatesPage.takeScreenshot('TC-TPL-E2E-001-demo-answered');
@@ -158,8 +163,7 @@ test.describe('Templates — end-to-end author and preview flow', () => {
     // helper.)
     await templatesPage.dragWidget('Heading');
     await templatesPage.expectConfigDrawerOpen(/heading/i);
-    await templatesPage.configDrawerCancelButton.click();
-    await expect(templatesPage.configDrawer).toBeHidden({ timeout: 5000 });
+    await templatesPage.cancelConfigDrawer();
 
     // Connect Start (idx 0) → Yes/No (idx 1)
     const beforeEdges = await templatesPage.getEdgeCount();

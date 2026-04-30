@@ -97,12 +97,57 @@ export class LoginPage extends BasePage {
   }
 
   /**
-   * Click the Log In button and wait for navigation to settle.
+   * Click the Log In button and wait for the post-login redirect.
+   *
+   * ⚠️  ONLY USE FOR POSITIVE TESTS (successful login).
+   * For negative tests (invalid credentials, errors), use `clickLoginButtonWithoutNavigation()` instead.
+   *
+   * Why not just `await loginButton.click()`:
+   *   `click()` waits for any navigation triggered by the click bounded by
+   *   the suite's `actionTimeout` (15 s). Blazor WASM's post-login chain —
+   *   form POST → 302 → WASM hydration → dashboard component mount — can
+   *   exceed 15 s on a cold cache, surfacing as `locator.click: Timeout
+   *   15000ms exceeded - waiting for scheduled navigations to finish`.
+   *
+   * Why not race click+networkidle:
+   *   On the login page, the network can already be idle before the form
+   *   POST starts, so `networkidle` resolves immediately and the helper
+   *   returns *before* the navigation actually fires. The very next call
+   *   on the page object then runs against the still-on-/Account/Login
+   *   tab, and fixture-driven flows fail with "selector not found" on
+   *   what looks like a logged-out page.
+   *
+   * What we do instead:
+   *   Subscribe to the navigation event before clicking (so we don't miss
+   *   it racing the click), click with `noWaitAfter: true` to opt out of
+   *   the auto-wait, then await the URL deterministically. After the URL
+   *   matches, give Blazor a chance to finish hydration via networkidle
+   *   so subsequent assertions see a fully-rendered dashboard.
    */
   async clickLoginButton(): Promise<void> {
+    await Promise.all([
+      this.page.waitForURL(/\/dashboard\/home/, { timeout: 60000 }),
+      this.loginButton.click({ noWaitAfter: true }),
+    ]);
+    await this.page
+      .waitForLoadState('networkidle', { timeout: 30000 })
+      .catch(() => {});
+  }
+
+  /**
+   * Click the Log In button WITHOUT waiting for navigation.
+   *
+   * Use this for negative tests (invalid credentials, form validation errors, etc.)
+   * where login is expected to fail and the page should remain on /Account/Login
+   * with an error message displayed.
+   *
+   * After calling this, check for error alerts or assertions that verify
+   * the page did NOT navigate to the dashboard.
+   */
+  async clickLoginButtonWithoutNavigation(): Promise<void> {
     await this.loginButton.click();
-    // Give Blazor WASM time to process the response
-    await this.page.waitForLoadState('networkidle', { timeout: 30000 });
+    // Brief wait for form submission to process (no navigation expected)
+    await this.page.waitForLoadState('networkidle', { timeout: 10000 }).catch(() => {});
   }
 
   /**
@@ -113,6 +158,17 @@ export class LoginPage extends BasePage {
     await this.fillEmail(credentials.email);
     await this.fillPassword(credentials.password);
     await this.clickLoginButton();
+  }
+
+  /**
+   * Perform a login with invalid credentials (expecting failure).
+   * Fills email/password but does NOT wait for dashboard navigation.
+   * @param credentials - { email, password }
+   */
+  async loginExpectingFailure(credentials: UserCredentials): Promise<void> {
+    await this.fillEmail(credentials.email);
+    await this.fillPassword(credentials.password);
+    await this.clickLoginButtonWithoutNavigation();
   }
 
   /**

@@ -2,6 +2,7 @@ import { test as base } from '@playwright/test';
 import { LoginPage } from '../pages/LoginPage';
 import { BuilderPage } from '../pages/BuilderPage';
 import { TemplatesPage } from '../pages/TemplatesPage';
+import { DemoPage } from '../pages/DemoPage';
 import { validUser } from '../data/users';
 
 /**
@@ -12,6 +13,7 @@ export type PageFixtures = {
   loginPage: LoginPage;
   builderPage: BuilderPage;
   templatesPage: TemplatesPage;
+  demoPage: DemoPage;
 };
 
 /**
@@ -57,6 +59,17 @@ export const test = base.extend<PageFixtures>({
     const templatesPage = new TemplatesPage(page);
     await templatesPage.ensureWideViewport();
     await use(templatesPage);
+  },
+
+  /**
+   * Fixture: demoPage
+   * Page Object for the runtime preview at `/Templates/Demo/{id}`. Does not
+   * navigate — tests reach the demo via `templatesPage.clickQrCode()` and
+   * then call `demoPage.waitForReady()` before interacting.
+   */
+  demoPage: async ({ page }, use) => {
+    const demoPage = new DemoPage(page);
+    await use(demoPage);
   },
 });
 

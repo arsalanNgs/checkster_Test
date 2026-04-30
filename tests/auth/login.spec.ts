@@ -76,7 +76,7 @@ test.describe('Login', () => {
       );
 
       await allure.step('Step 1: Enter correct email and wrong password', async () => {
-        await loginPage.login(invalidUsers.wrongPassword);
+        await loginPage.loginExpectingFailure(invalidUsers.wrongPassword);
       });
 
       await allure.step('Step 2: Verify error alert is displayed', async () => {
@@ -106,7 +106,7 @@ test.describe('Login', () => {
       );
 
       await allure.step('Step 1: Enter non-existent email and a password', async () => {
-        await loginPage.login(invalidUsers.wrongEmail);
+        await loginPage.loginExpectingFailure(invalidUsers.wrongEmail);
       });
 
       await allure.step('Step 2: Verify error alert is displayed', async () => {
@@ -132,7 +132,7 @@ test.describe('Login', () => {
       );
 
       await allure.step('Step 1: Click Log in without entering credentials', async () => {
-        await loginPage.clickLoginButton();
+        await loginPage.clickLoginButtonWithoutNavigation();
         // Allow brief time for any validation UI to appear
         await loginPage.waitForTimeout(2000);
       });
@@ -156,7 +156,7 @@ test.describe('Login', () => {
       );
 
       await allure.step('Step 1: Enter invalid email format and valid password', async () => {
-        await loginPage.login(invalidUsers.invalidEmailFormat);
+        await loginPage.loginExpectingFailure(invalidUsers.invalidEmailFormat);
       });
 
       await allure.step('Step 2: Verify user is not authenticated', async () => {

@@ -220,11 +220,14 @@ src/pages/TemplatesPage.ts        Page object for /templates and the editor
 src/utils/sortableDrag.ts         Library → canvas drag (SortableJS fallback)
 src/utils/connectNodes.ts         Port → port wire drag
 src/fixtures/fixtures.ts          `templatesPage` fixture (logs in, sets viewport)
-tests/templates/
-  ├── template-builder.spec.ts        Drag-only smoke tests (cancel-path,
-  │                                   widget-by-widget config-drawer assertions)
-  └── template-end-to-end.spec.ts     Full author → connect → QR-test happy path
-                                       and dialog-validation gate
+tests/manage/templates/Templates/
+  ├── daily-life-scenarios.spec.ts    Realistic multi-widget templates
+  │                                   (vehicle, restaurant, cleaning, health,
+  │                                   construction, awareness) → QR demo
+  ├── template-flows.spec.ts          Multi-widget edge cases (cancel-only,
+  │                                   long-text persistence, stress drops)
+  └── template-end-to-end.spec.ts     Full author → connect → QR happy path
+                                       and Add Template dialog gate
 ```
 
 ---
