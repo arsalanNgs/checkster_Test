@@ -165,9 +165,10 @@ export class DemoPage extends BasePage {
     await openBtn.click();
     // The MudPicker popover is rendered at the page root (portal) — so the
     // day buttons live outside the card, and we look them up from `page`.
+    // Skip buttons with mud-hidden class (padding days from other months).
     const targetDay = day ?? new Date().getDate();
     const dayButton = this.page
-      .locator('.mud-picker-popover-paper:visible button.mud-picker-calendar-day')
+      .locator('.mud-picker-popover-paper:visible button.mud-picker-calendar-day:not(.mud-hidden)')
       .filter({ hasText: new RegExp(`^${targetDay}$`) })
       .first();
     await dayButton.waitFor({ state: 'visible', timeout: 5000 });
