@@ -1,4 +1,4 @@
-import { test, expect } from '../../../../src/fixtures/fixtures';
+import { test, expect } from '../../../src/fixtures/fixtures';
 import { allure } from 'allure-playwright';
 
 /**
