@@ -24,3 +24,9 @@ Thumbs.db
 .idea/
 *.suo
 *.user
+
+# Screenshots and artifacts (auto-generated)
+*.png
+.playwright-mcp/
+.claude/scheduled_tasks.lock
+.claude/*.lock
