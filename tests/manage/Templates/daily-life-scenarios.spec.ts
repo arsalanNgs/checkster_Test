@@ -1,5 +1,5 @@
-import { test, expect } from '../../../../src/fixtures/fixtures';
-import { TemplatesPage, WidgetType } from '../../../../src/pages/TemplatesPage';
+import { test, expect } from '../../../src/fixtures/fixtures';
+import { TemplatesPage, WidgetType } from '../../../src/pages/TemplatesPage';
 import { allure } from 'allure-playwright';
 
 /**
@@ -100,7 +100,7 @@ type DemoFill = (
  */
 async function openQrAndFillDemo(
   templatesPage: TemplatesPage,
-  demoPage: import('../../../../src/pages/DemoPage').DemoPage,
+  demoPage: import('../../../src/pages/DemoPage').DemoPage,
   templateName: string,
   fills: DemoFill[]
 ): Promise<void> {
