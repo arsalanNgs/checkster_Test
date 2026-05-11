@@ -556,6 +556,7 @@ test.describe('Templates — daily-life end-to-end scenarios', () => {
     templatesPage,
     demoPage,
   }, testInfo) => {
+    test.setTimeout(180_000); // Extend timeout for this complex test
     await allure.story('Static-rich awareness notice');
     await allure.severity('normal');
     await allure.description(

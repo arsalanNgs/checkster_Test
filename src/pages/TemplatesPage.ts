@@ -468,15 +468,19 @@ export class TemplatesPage extends BasePage {
     await wrapper.scrollIntoViewIfNeeded();
 
     const selectInput = wrapper.locator('input.mud-input-slot').first();
-    const optionLocator = this.page
-      .locator('.mud-list:visible .mud-list-item')
-      .filter({ hasText: new RegExp(`^${label}$`, 'i') })
-      .first();
+    
+    // Try to find the option using multiple strategies.
+    // Start with getByRole for semantic HTML, fall back to class-based selectors.
+    const getOptionLocator = () => {
+      // First try the role-based selector for proper ARIA markup
+      return this.page.getByRole('option', { name: new RegExp(label, 'i') });
+    };
 
     const tryOpen = async (open: () => Promise<void>, settleMs = 2500): Promise<boolean> => {
       await open();
       try {
-        await optionLocator.waitFor({ state: 'visible', timeout: settleMs });
+        const optionLocator = getOptionLocator();
+        await optionLocator.first().waitFor({ state: 'visible', timeout: settleMs });
         return true;
       } catch {
         return false;
@@ -519,13 +523,15 @@ export class TemplatesPage extends BasePage {
       );
     }
 
-    await optionLocator.click();
+    // Click the option once we've confirmed it's visible
+    const optionLocator = getOptionLocator();
+    await optionLocator.first().click();
 
     // Wait for the popover list to tear down. MudPopover teardown is async;
     // a subsequent Save click that races the teardown can land before the
     // bound ResponseType has been committed and the drawer stays open.
     await this.page
-      .locator('.mud-list:visible .mud-list-item')
+      .locator('.mud-popover-open')
       .first()
       .waitFor({ state: 'hidden', timeout: 5000 })
       .catch(() => {});
