@@ -42,10 +42,10 @@ stages:
     - task: Cache@2
       displayName: Cache npm
       inputs:
-        key: 'npm | "$(Agent.OS)" | package-lock.json'
-        restoreKeys: |
-          npm | "$(Agent.OS)"
-        path: ~/.npm
+       key: 'npm | "$(Agent.OS)" | package-lock.json'
+       restoreKeys: |
+        npm | "$(Agent.OS)"
+       path: $(Agent.HomeDirectory)/.npm
 
     # ========================
     # 3. Install dependencies
@@ -90,6 +90,15 @@ stages:
       inputs:
         targetPath: 'allure-results'
         artifact: 'allure-results'
+
+    - task: PublishTestResults@2
+      displayName: Publish Playwright Test Results
+      condition: always()
+      inputs:
+       testResultsFormat: 'JUnit'
+       testResultsFiles: '**/junit.xml'
+       failTaskOnFailedTests: true
+       testRunTitle: 'Playwright Automation Run'
 
     # ========================
     # 8. Publish Allure HTML Report
