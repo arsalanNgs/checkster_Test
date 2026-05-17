@@ -71,7 +71,7 @@ export const envConfig = {
   browser: validateBrowser(optionalEnv('BROWSER', 'chromium')),
 
   /** Browser settings */
-  headless: optionalEnv('HEADLESS', 'true') === 'false',
+  headless: optionalEnv('HEADLESS', 'true') !== 'false',
 
   /** Timeouts in milliseconds */
   defaultTimeout: parseInt(optionalEnv('DEFAULT_TIMEOUT', '30000'), 10),
