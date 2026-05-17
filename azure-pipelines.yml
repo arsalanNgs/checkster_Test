@@ -1,0 +1,102 @@
+trigger:
+- main
+
+pr:
+- main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+- group: QA_ENV   # ✅ YOUR VARIABLE GROUP ADDED HERE
+
+- name: NODE_VERSION
+  value: '20.x'
+
+- name: PLAYWRIGHT_BROWSERS_PATH
+  value: ~/.cache/ms-playwright
+
+- name: CI
+  value: true
+
+stages:
+- stage: Test
+  displayName: Playwright Tests
+  jobs:
+  - job: PlaywrightJob
+    timeoutInMinutes: 60
+
+    steps:
+
+    # ========================
+    # 1. Node Setup
+    # ========================
+    - task: NodeTool@0
+      displayName: Install Node.js
+      inputs:
+        versionSpec: '$(NODE_VERSION)'
+
+    # ========================
+    # 2. Cache npm
+    # ========================
+    - task: Cache@2
+      displayName: Cache npm
+      inputs:
+        key: 'npm | "$(Agent.OS)" | package-lock.json'
+        restoreKeys: |
+          npm | "$(Agent.OS)"
+        path: ~/.npm
+
+    # ========================
+    # 3. Install dependencies
+    # ========================
+    - script: |
+        npm ci
+      displayName: Install dependencies
+
+    # ========================
+    # 4. Install Playwright browsers
+    # ========================
+    - script: |
+        npx playwright install --with-deps
+      displayName: Install Playwright Browsers
+
+    # ========================
+    # 5. Run tests (IMPORTANT FIX HERE)
+    # ========================
+    - script: |
+        npx playwright test --reporter=line,allure-playwright
+      displayName: Run Playwright Tests
+      env:
+        CI: true
+        BASE_URL: $(BASE_URL)
+        USERNAME: $(USERNAME)
+        PASSWORD: $(PASSWORD)
+
+    # ========================
+    # 6. Generate Allure report
+    # ========================
+    - script: |
+        npx allure generate allure-results --clean -o allure-report
+      displayName: Generate Allure Report
+      condition: always()
+
+    # ========================
+    # 7. Publish Allure Results (raw)
+    # ========================
+    - task: PublishPipelineArtifact@1
+      displayName: Publish Allure Results
+      condition: always()
+      inputs:
+        targetPath: 'allure-results'
+        artifact: 'allure-results'
+
+    # ========================
+    # 8. Publish Allure HTML Report
+    # ========================
+    - task: PublishPipelineArtifact@1
+      displayName: Publish Allure Report
+      condition: always()
+      inputs:
+        targetPath: 'allure-report'
+        artifact: 'allure-report'
