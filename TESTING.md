@@ -75,7 +75,7 @@ Forbidden:
 | Drawer Multiline form-line input | `input[placeholder="Question text"]` | Note: no `…` ellipsis |
 | MudSelect popover option | `.mud-list:visible .mud-list-item` | Popover renders at page root |
 | QR code anchor | `a:has(img[alt="QR Code"])` | Use `el.click()` via evaluate; can be off-screen |
-| Demo heading | `getByRole('heading', { name: /Demo Checklist/i })` | |
+| Demo heading | `page.locator('h3').first()` | Returns the template name as the heading |
 | Demo question card | `form[method="post"] .mud-paper.mud-paper-outlined` | One per question |
 | Demo text answer | card → `input[placeholder="Start typing..."]` | |
 | Demo number answer | card → `input[placeholder="Enter a number..."]` | |
@@ -297,8 +297,7 @@ and `DemoPage` encodes the contract.
 ### 5.1 Page structure
 
 ```html
-<h3 class="mud-typography mud-typography-h3">Demo Checklist</h3>
-<div class="mud-chip">{templateName}</div>
+<h3 class="mud-typography mud-typography-h3">{templateName}</h3>
 <div class="mud-chip">Version 1</div>
 <form method="post">
   <div class="mud-paper mud-paper-outlined pa-2 mb-3"> <!-- question 1 -->

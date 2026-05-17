@@ -110,7 +110,7 @@ Note `YesNoCard` (not `YesNo`) and `RichText` (the library label says "Text").
 
 | What | Locator |
 |---|---|
-| Page heading | `getByRole('heading', { name: /Demo Checklist/i })` |
+| Page heading | `page.locator('h3').first()` (shows template name, not static 'Demo Checklist') |
 | Template name | `getByText(<your template name>)` |
 | Question prompt | `getByText(<your question text>)` |
 | Yes radio | `getByRole('radio', { name: /^yes$/i })` |

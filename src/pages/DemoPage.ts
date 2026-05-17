@@ -10,8 +10,7 @@ import { BasePage } from './BasePage';
  * through the demo to verify the full author → publish → consume loop.
  *
  * DOM contract (confirmed by `_scout-demo.spec.ts` against UAT):
- *   - Heading:          `<h3>Demo Checklist</h3>`
- *   - Template name:    `<div class="mud-chip">{name}</div>`
+ *   - Heading:          `<h3>{templateName}</h3>` (dynamic - shows the template name)
  *   - Form root:        `<form method="post">`
  *   - Question card:    `<div class="mud-paper mud-paper-outlined pa-2 mb-3">`
  *                        Each card contains a numbered prompt
@@ -44,7 +43,9 @@ export class DemoPage extends BasePage {
 
   constructor(page: Page) {
     super(page);
-    this.heading = page.getByRole('heading', { name: /Demo Checklist/i });
+    // The heading now shows the template name dynamically (no longer static "Demo Checklist")
+    // Select the first h3, which is the template name heading
+    this.heading = page.locator('h3').first();
     // The submission form wraps every numbered question. Scoping helpers to
     // the form keeps the global Help drawer / FAB out of locator results.
     this.form = page.locator('form[method="post"]');
@@ -60,17 +61,18 @@ export class DemoPage extends BasePage {
    * the Blazor component for the demo can still be rendering — assertions
    * that fire before this resolves see the editor canvas.
    *
-   * We wait for: URL match → the "Demo Checklist" heading → at least one
+   * We wait for: URL match → the template name heading (h3) → at least one
    * question card. All three are required because (a) the URL flips on
    * route announcement before render, (b) the heading appears before the
    * form hydrates, and (c) chip text alone can briefly appear without the
    * questions.
    */
   async waitForReady(templateName?: string): Promise<void> {
-    await expect(this.page).toHaveURL(/\/Templates\/Demo\//);
+    await expect(this.page).toHaveURL(/\/Templates\/Demo\//);  
     await expect(this.heading).toBeVisible({ timeout: 20000 });
+    // If templateName is provided, also wait for it to be visible in the heading
     if (templateName) {
-      await expect(this.page.getByText(templateName)).toBeVisible({ timeout: 10000 });
+      await expect(this.heading.filter({ hasText: templateName })).toBeVisible({ timeout: 10000 });
     }
     await expect(this.questionCards.first()).toBeVisible({ timeout: 15000 });
     // Blazor occasionally re-hydrates after the first paint. networkidle
