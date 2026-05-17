@@ -8,9 +8,16 @@ pool:
   vmImage: 'ubuntu-latest'
 
 variables:
-  NODE_VERSION: '20.x'
-  PLAYWRIGHT_BROWSERS_PATH: ~/.cache/ms-playwright
-  CI: true
+- group: QA_ENV   # ✅ YOUR VARIABLE GROUP ADDED HERE
+
+- name: NODE_VERSION
+  value: '20.x'
+
+- name: PLAYWRIGHT_BROWSERS_PATH
+  value: ~/.cache/ms-playwright
+
+- name: CI
+  value: true
 
 stages:
 - stage: Test
@@ -55,14 +62,16 @@ stages:
       displayName: Install Playwright Browsers
 
     # ========================
-    # 5. Run tests (with retries + parallel)
+    # 5. Run tests (IMPORTANT FIX HERE)
     # ========================
     - script: |
         npx playwright test --reporter=line,allure-playwright
       displayName: Run Playwright Tests
-
       env:
         CI: true
+        BASE_URL: $(BASE_URL)
+        USERNAME: $(USERNAME)
+        PASSWORD: $(PASSWORD)
 
     # ========================
     # 6. Generate Allure report
