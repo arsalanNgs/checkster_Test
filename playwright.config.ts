@@ -51,25 +51,28 @@ export default defineConfig({
 
   /* Reporter configuration - Allure + HTML dual reporting */
   reporter: [
-    ['list'],
-    ['html', { outputFolder: 'playwright-report', open: 'never' }],
-    [
-      'allure-playwright',
-      {
-        detail: true,
-        outputFolder: 'allure-results',
-        suiteTitle: false,
-        environmentInfo: {
-          Environment: 'UAT',
-          BaseURL: envConfig.baseUrl,
-          Browser: envConfig.browser,
-          Framework: 'Playwright',
-          Language: 'TypeScript',
-        },
-      },
-    ],
-  ],
+  ['list'],
+  ['html', { outputFolder: 'playwright-report', open: 'never' }],
 
+  // ✅ ADD THIS (for Azure Test Run publishing)
+  ['junit', { outputFile: 'test-results/junit.xml' }],
+
+  [
+    'allure-playwright',
+    {
+      detail: true,
+      outputFolder: 'allure-results',
+      suiteTitle: false,
+      environmentInfo: {
+        Environment: 'UAT',
+        BaseURL: envConfig.baseUrl,
+        Browser: envConfig.browser,
+        Framework: 'Playwright',
+        Language: 'TypeScript',
+      },
+    },
+  ],
+],
   use: {
     /* Base URL for all tests */
     baseURL: envConfig.baseUrl,
