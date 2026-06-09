@@ -119,15 +119,15 @@ test.describe('Templates — end-to-end author and preview flow', () => {
     await templatesPage.goto();
     const dialog = await templatesPage.openAddTemplateDialog();
 
-    // Save is disabled until the required Name field has content.
-    const saveBtn = dialog.getByRole('button', { name: /^save$/i });
-    await expect(saveBtn).toBeDisabled();
+    // Create Template is disabled until the required Name field has content.
+    const createBtn = dialog.getByRole('button', { name: /create template/i });
+    await expect(createBtn).toBeDisabled();
 
     await dialog.getByRole('textbox', { name: /name/i }).fill('Validation Probe');
-    await expect(saveBtn).toBeEnabled();
+    await expect(createBtn).toBeEnabled();
 
-    // Cancel out — do not actually create. Test stays side-effect free.
-    await dialog.getByRole('button', { name: /cancel/i }).click();
+    // Close without creating — test stays side-effect free.
+    await dialog.getByRole('button', { name: /^close$/i }).click();
     await expect(dialog).toBeHidden({ timeout: 5000 });
     await expect(page).toHaveURL(/\/templates(\?.*)?$/);
   });

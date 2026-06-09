@@ -91,11 +91,21 @@ export class TemplatesPage extends BasePage {
    */
   async closeConfigDrawer(): Promise<void> {
     if (!(await this.configDrawer.isVisible())) return;
-    const box = await this.canvas.boundingBox();
-    if (!box) return;
-    // Click far-left bottom corner of canvas — empty space, no nodes there
-    await this.page.mouse.click(box.x + 30, box.y + box.height - 30);
-    await this.configDrawer.waitFor({ state: 'hidden', timeout: 5000 });
+
+    // Prefer Cancel — a bare canvas click does not always dismiss drawers
+    // that opened in a half-configured state (e.g. Signature surface-check).
+    await this.configDrawerCancelButton
+      .evaluate((el) => (el as HTMLButtonElement).click())
+      .catch(() => {});
+    try {
+      await expect(this.configDrawer).toBeHidden({ timeout: 3000 });
+      return;
+    } catch {
+      const box = await this.canvas.boundingBox();
+      if (!box) return;
+      await this.page.mouse.click(box.x + 30, box.y + box.height - 30);
+      await this.configDrawer.waitFor({ state: 'hidden', timeout: 5000 });
+    }
   }
 
   /**
@@ -256,27 +266,36 @@ export class TemplatesPage extends BasePage {
   // ─── List page / Add Template ────────────────────────────────────────────────
 
   /**
-   * Open the "Add Template" dialog from the Templates list page. Assumes
-   * caller is already on `/templates` (use `goto()` first).
+   * Open the name/description form for creating a template from the list page.
+   * Assumes caller is already on `/templates` (use `goto()` first).
    *
-   * The list page header has three icon-buttons: visibility, library link,
-   * and "+". The plus icon (`d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"`) opens
-   * the Add Template MudDialog.
+   * The list page header "+" button opens a **Create New Template** chooser
+   * (Browse Library / Describe Checklist / From Scratch). Automation picks
+   * **From Scratch**, then waits for the MudDialog that exposes the Name and
+   * Description fields.
    */
   async openAddTemplateDialog(): Promise<Locator> {
     const addBtn = this.page
       .locator('button:has(svg path[d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"])')
       .first();
     await addBtn.click();
-    const dialog = this.page.locator('.mud-dialog').filter({ has: this.page.getByRole('heading', { name: /Add Template/i }) });
-    await dialog.waitFor({ state: 'visible', timeout: 10000 });
-    return dialog;
+
+    const chooserDialog = this.page.getByRole('dialog', { name: /Create New Template/i });
+    await chooserDialog.waitFor({ state: 'visible', timeout: 10000 });
+    await chooserDialog.getByRole('heading', { name: /^From Scratch$/i }).click();
+
+    const formDialog = this.page
+      .locator('.mud-dialog')
+      .filter({ has: this.page.getByRole('textbox', { name: /name/i }) });
+    await formDialog.waitFor({ state: 'visible', timeout: 10000 });
+    return formDialog;
   }
 
   /**
    * Create a new template from the list page.
    *
-   * Fills the Add Template dialog with name + description, clicks Save, and
+   * Fills the create-template form (Name + optional Description) after choosing
+   * **From Scratch** in the chooser, clicks Save, and waits for the redirect to
    * waits for the redirect to `/Templates/Edit/{id}`. Returns the new
    * template's ID parsed from the URL — useful for cleanup or follow-up
    * navigation.
@@ -287,7 +306,7 @@ export class TemplatesPage extends BasePage {
     if (description) {
       await dialog.getByRole('textbox', { name: /description/i }).fill(description);
     }
-    await dialog.getByRole('button', { name: /^save$/i }).click();
+    await dialog.getByRole('button', { name: /create template/i }).click();
     await this.page.waitForURL(/\/Templates\/Edit\//, { timeout: 15000 });
     // Wait for editor hydration (canvas + library both visible)
     await this.canvas.waitFor({ state: 'visible', timeout: 20000 });
@@ -541,7 +560,161 @@ export class TemplatesPage extends BasePage {
     await expect(wrapper).toContainText(label, { timeout: 5000 }).catch(() => {});
   }
 
-  // ─── Connection wires ────────────────────────────────────────────────────────
+  /**
+   * Dismiss panels that overlap the diagram canvas and steal pointer events
+   * during port-to-port connection drags (Help rail, config drawer).
+   *
+   * Deliberately does NOT click "Zoom to fit". Fit is two-sided and harmful
+   * here: with a couple of clustered nodes it zooms *in* to ~865%, where the
+   * ports grow larger than the usable region — panPortsIntoView can then never
+   * satisfy "fits", and because every retry re-fit re-creates the over-zoom,
+   * the 2-node connect blew the 120s test budget. Leaving the view at its
+   * native zoom keeps the ports a sane size; panPortsIntoView handles bringing
+   * the specific pair into reach (and ensurePortsInView still guards the rare
+   * over-zoom case by zooming out).
+   */
+  async prepareCanvasForConnection(): Promise<void> {
+    const closeHelp = this.page.getByRole('button', { name: /close help/i });
+    if (await closeHelp.isVisible().catch(() => false)) {
+      await closeHelp.evaluate((el) => (el as HTMLButtonElement).click());
+    }
+
+    await this.closeConfigDrawer();
+  }
+
+  /**
+   * Pan the diagram by dragging an empty patch of canvas. Confirmed by probe:
+   * the canvas pans grab-style — content follows the drag (drag right → content
+   * moves right), roughly 1:1; mouse-wheel-X does nothing. The grab point is the
+   * lower band of the canvas, clear of the widget-library strip, where the
+   * (top-row) nodes never sit.
+   */
+  async panCanvas(dx: number, dy: number): Promise<void> {
+    const cb = await this.canvas.boundingBox();
+    const vp = this.page.viewportSize();
+    if (!cb || !vp) return;
+    const lib = await this.widgetLibrary.boundingBox().catch(() => null);
+    const libRight = lib ? lib.x + lib.width : cb.x;
+    const right = Math.min(cb.x + cb.width, vp.width);
+    const px = Math.min((libRight + right) / 2, vp.width - 80);
+    const py = Math.min(cb.y + cb.height - 80, vp.height - 60);
+    await this.page.mouse.move(px, py);
+    await this.page.mouse.down();
+    await this.page.mouse.move(px + dx, py + dy, { steps: 18 });
+    await this.page.mouse.up();
+    await this.page.waitForTimeout(300);
+  }
+
+  /**
+   * Pan the diagram until both ports sit inside the reachable region.
+   *
+   * Zoom-to-fit parks the leftmost nodes of a wide chain *under* the 320px
+   * widget-library drawer (traced: ports at x≈382/484, library right ≈580), so
+   * the connection drag lands on the library instead of the port. Zoom-out is
+   * anchored off-screen-left and only makes it worse, and collapsing the library
+   * crashes Blazor — but dragging empty canvas pans reliably. Measure the ports,
+   * pan to bring them clear of the library / viewport edges, and re-measure
+   * (the pan ratio isn't exactly 1:1, so iterate). Adjacent-node ports are only
+   * ~100px apart, so they always fit the region together; this returns
+   * immediately when they already do (e.g. the centred pairs of a chain, or the
+   * over-zoom case after ensurePortsInView).
+   */
+  async panPortsIntoView(source: Locator, target: Locator): Promise<void> {
+    const M = 45;
+    for (let i = 0; i < 8; i++) {
+      const cb = await this.canvas.boundingBox();
+      const vp = this.page.viewportSize();
+      if (!cb || !vp) return;
+      const lib = await this.widgetLibrary.boundingBox().catch(() => null);
+      const libRight = lib ? lib.x + lib.width : cb.x;
+      const left = Math.max(cb.x, libRight) + M;
+      const right = Math.min(cb.x + cb.width, vp.width) - M;
+      const top = Math.max(cb.y, 0) + M;
+      const bottom = Math.min(cb.y + cb.height, vp.height) - M;
+      const s = await source.boundingBox().catch(() => null);
+      const t = await target.boundingBox().catch(() => null);
+      if (!s || !t) return;
+      const minX = Math.min(s.x, t.x);
+      const maxX = Math.max(s.x + s.width, t.x + t.width);
+      const minY = Math.min(s.y, t.y);
+      const maxY = Math.max(s.y + s.height, t.y + t.height);
+      let dx = 0;
+      let dy = 0;
+      if (minX < left) dx = left - minX + 25;
+      else if (maxX > right) dx = right - maxX - 25;
+      if (minY < top) dy = top - minY + 25;
+      else if (maxY > bottom) dy = bottom - maxY - 25;
+      if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+      await this.panCanvas(dx, dy);
+    }
+  }
+
+  /**
+   * Wait until a locator's bounding box stops moving (two consecutive reads
+   * agree within 1px), or `timeout` elapses. Used to let a canvas zoom/pan
+   * animation settle before a position-sensitive mouse drag.
+   */
+  async waitForLocatorStable(loc: Locator, timeout = 2500): Promise<void> {
+    let prev = await loc.boundingBox().catch(() => null);
+    const start = Date.now();
+    while (Date.now() - start < timeout) {
+      await this.page.waitForTimeout(120);
+      const cur = await loc.boundingBox().catch(() => null);
+      if (
+        prev &&
+        cur &&
+        Math.abs(prev.x - cur.x) < 1 &&
+        Math.abs(prev.y - cur.y) < 1
+      ) {
+        return;
+      }
+      prev = cur;
+    }
+  }
+
+  /**
+   * Zoom out until both ports lie fully inside the canvas viewport.
+   *
+   * Zoom-to-fit is two-sided: long chains zoom *out* to fit everything (good),
+   * but a couple of clustered nodes (Start + one widget) zoom *in* hard — we've
+   * observed ~865%, ballooning the target node and its left port off the right
+   * edge (often under the config drawer), so the port-to-port drag can never
+   * land. Reading the zoom `%` readout is fragile (step size varies); instead
+   * measure the real thing — drive "Zoom out" until both port boxes fit inside
+   * the canvas box. When the fit already sits everything on-screen this returns
+   * on the first check and is a no-op.
+   *
+   * NOTE: this handles the over-zoom (few clustered nodes) case. It does NOT
+   * solve wide multi-node chains (e.g. daily-life scenarios). Conclusively
+   * traced: with 5 nodes, zoom-to-fit settles at ~131% and parks the two
+   * leftmost nodes' ports at x≈386 / x≈483 — both *under* the 320px
+   * widget-library drawer (right edge ≈575), so the connection drag lands on
+   * the library, not the port. The available levers all dead-end: "Zoom out"
+   * is anchored off-screen-left so it slides those nodes further off; and
+   * collapsing the library tears down Blazor-managed DOM and severs SignalR
+   * ("Target page has been closed"). The real fix is to pan the specific pair
+   * out from under the library before dragging — best done with live/headed
+   * debugging to pin down the diagram's pan gesture.
+   */
+  async ensurePortsInView(source: Locator, target: Locator): Promise<void> {
+    const zoomOut = this.page.getByRole('button', { name: /zoom out/i });
+    for (let i = 0; i < 20; i++) {
+      const canvasBox = await this.canvas.boundingBox();
+      const sourceBox = await source.boundingBox().catch(() => null);
+      const targetBox = await target.boundingBox().catch(() => null);
+      if (!canvasBox) return;
+      const inside = (r: { x: number; y: number; width: number; height: number } | null) =>
+        !!r &&
+        r.x >= canvasBox.x &&
+        r.y >= canvasBox.y &&
+        r.x + r.width <= canvasBox.x + canvasBox.width &&
+        r.y + r.height <= canvasBox.y + canvasBox.height;
+      if (inside(sourceBox) && inside(targetBox)) return;
+      if (!(await zoomOut.isVisible().catch(() => false))) return;
+      await zoomOut.evaluate((el) => (el as HTMLButtonElement).click());
+      await this.page.waitForTimeout(100);
+    }
+  }
 
   /**
    * Connect node[from] → node[to] via the right-output / left-input ports.
@@ -552,10 +725,8 @@ export class TemplatesPage extends BasePage {
    */
   async connectNodesByIndex(fromIndex: number, toIndex: number): Promise<void> {
     const nodes = this.page.locator('.diagram-node');
-    const sourcePort = nodes.nth(fromIndex).locator('.diagram-port.right').first();
-    const targetPort = nodes.nth(toIndex).locator('.diagram-port.left').first();
-    await sourcePort.waitFor({ state: 'visible', timeout: 5000 });
-    await targetPort.waitFor({ state: 'visible', timeout: 5000 });
+    await nodes.nth(fromIndex).locator('.diagram-port.right').first().waitFor({ state: 'visible', timeout: 5000 });
+    await nodes.nth(toIndex).locator('.diagram-port.left').first().waitFor({ state: 'visible', timeout: 5000 });
 
     const before = await this.getEdgeCount();
 
@@ -568,14 +739,31 @@ export class TemplatesPage extends BasePage {
     // bounding boxes (via fresh locators), and drives a fresh drag. This
     // makes the helper robust to layout drift between connections without
     // increasing the success-path timeout.
-    const MAX_ATTEMPTS = 4;
+    const MAX_ATTEMPTS = 6;
     for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
+      await this.prepareCanvasForConnection();
+
+      const sourcePort = nodes.nth(fromIndex).locator('.diagram-port.right').first();
+      const targetPort = nodes.nth(toIndex).locator('.diagram-port.left').first();
       await sourcePort.scrollIntoViewIfNeeded();
       await targetPort.scrollIntoViewIfNeeded();
+      // Safety net for the rare over-zoom (ports bigger than the canvas) —
+      // normally a no-op now that we no longer call "Zoom to fit".
+      await this.ensurePortsInView(sourcePort, targetPort);
+      // Bring the specific pair into the reachable region: at native zoom a
+      // wide chain's pair can sit off-screen or under the library drawer.
+      await this.panPortsIntoView(sourcePort, targetPort);
+      // "Zoom to fit" / "Zoom out" animate the canvas transform. connectPorts
+      // reads each port's bounding box and immediately drags to it, so reading
+      // mid-animation lands the mouse-down where the port *was* — on empty
+      // canvas, which pans the diagram instead of grabbing the port. Wait for
+      // both ports to stop moving before driving the drag.
+      await this.waitForLocatorStable(sourcePort);
+      await this.waitForLocatorStable(targetPort);
       await connectPorts(this.page, sourcePort, targetPort);
       try {
         await expect
-          .poll(() => this.getEdgeCount(), { timeout: 3000 })
+          .poll(() => this.getEdgeCount(), { timeout: 8000 })
           .toBe(before + 1);
         return;
       } catch {
@@ -586,7 +774,7 @@ export class TemplatesPage extends BasePage {
         }
         // Brief settle so any in-flight Blazor re-render of the canvas
         // finishes before the next attempt re-reads port positions.
-        await this.page.waitForTimeout(250);
+        await this.page.waitForTimeout(400);
       }
     }
   }

@@ -42,7 +42,8 @@
       "WebFetch(domain:localhost)",
       "Bash(awk '/===DEMO_DOM_START===/,/===DEMO_DOM_END===/' C:/Users/arsal/AppData/Local/Temp/claude/C--checkster-automation/e3c49aee-6bee-476d-8381-e14f8f02c1e6/tasks/b0un4yedp.output)",
       "Bash(xargs -I {} sh -c 'echo \"=== {} ===\"; sed -n \"9,25p\" {}')",
-      "Bash(grep *)"
+      "Bash(grep *)",
+      "Bash(echo \"==exit:$?==\")"
     ]
   }
 }

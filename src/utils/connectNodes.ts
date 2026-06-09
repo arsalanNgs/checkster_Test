@@ -33,10 +33,10 @@ export async function connectPorts(
   await page.mouse.move(sx, sy);
   await page.mouse.down();
   // A few small moves first so the canvas registers the drag-start.
-  await page.mouse.move(sx + 4, sy + 4, { steps: 4 });
+  await page.mouse.move(sx + 4, sy + 4, { steps: 6 });
   // Long arc to the target port so dragover hit-tests fire continuously.
-  await page.mouse.move(tx, ty, { steps: opts.steps ?? 30 });
-  // Settle on the target so the drop-test resolves to the right port.
-  await page.mouse.move(tx, ty, { steps: 3 });
+  await page.mouse.move(tx, ty, { steps: opts.steps ?? 40 });
+  // Dwell on the target port so the drop hit-test resolves before mouseup.
+  await page.mouse.move(tx, ty, { steps: 5 });
   await page.mouse.up();
 }
